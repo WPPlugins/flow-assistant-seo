@@ -1,0 +1,1274 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Flow Assistant SEO\n"
+"Report-Msgid-Bugs-To: \n"
+"X-Domain: flow-assistant-seo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: admin/views/generator.php:10
+msgid "Getting started"
+msgstr ""
+
+#: admin/views/generator.php:11
+msgid "Follow these steps to create your first article."
+msgstr ""
+
+#: admin/views/generator.php:17
+msgid "Plugin settings (language, tone, Elementor model, internal links)"
+msgstr ""
+
+#: admin/views/generator.php:19
+msgid "Plugin settings (language, tone, Elementor model)"
+msgstr ""
+
+#: admin/views/generator.php:24
+msgid "Choose an AI provider, paste your API key and click \"Test connection and save the key\"."
+msgstr ""
+
+#: admin/views/generator.php:25
+msgid "Choose your model by clicking one of the cards."
+msgstr ""
+
+#: admin/views/generator.php:26
+msgid "Choose the article type: SEO guide or news analysis."
+msgstr ""
+
+#: admin/views/generator.php:27
+msgid "Enter a short main keyword (2 to 4 words) and, if you wish, secondary keywords."
+msgstr ""
+
+#: admin/views/generator.php:28
+msgid "Describe the angle of this article, according to the type of article you want to create. For a news analysis, paste the text of the news (about 300 words or more) in the Source field: the AI writes an original analysis from it, in its own words."
+msgstr ""
+
+#: admin/views/generator.php:29
+msgid "Choose the category or keep the default choice, the featured image, the language and the length of the text."
+msgstr ""
+
+#: admin/views/generator.php:30
+msgid "If Elementor is installed, tick the Elementor box."
+msgstr ""
+
+#: admin/views/generator.php:31
+msgid "Click \"Generate a draft\". The article is saved as a draft: you will find it in your Posts."
+msgstr ""
+
+#: admin/views/generator.php:33
+msgid "Read it, correct it and complete it if needed. Then open it with \"Edit\" to check the SEO: the Yoast SEO box below the article shows the SEO score, and the \"Internal link suggestions\" box lets you add internal links."
+msgstr ""
+
+#: admin/views/generator.php:35
+msgid "Read it, correct it and complete it if needed. Then open it with \"Edit\": the Flow Assistant SEO box below the article gives the main keyword, the SEO title and the meta description, ready to copy into your SEO plugin."
+msgstr ""
+
+#: admin/views/generator.php:37
+msgid "When everything is fine, click \"Publish\"."
+msgstr ""
+
+#: admin/views/generator.php:53
+msgid "Open your latest draft at the internal link suggestions"
+msgstr ""
+
+#: admin/views/generator.php:59
+msgid "AI connection"
+msgstr ""
+
+#: admin/views/generator.php:63
+msgid "Your API key stays in this browser."
+msgstr ""
+
+#: admin/views/generator.php:64
+msgid "It is never sent to this website's server or to the plugin author. It is sent only to the AI provider you choose. Use a dedicated key with a spending limit, and only on a computer you trust: a malicious browser extension could read it."
+msgstr ""
+
+#: admin/views/generator.php:70
+msgid "AI provider"
+msgstr ""
+
+#: admin/views/generator.php:80
+msgid "API key"
+msgstr ""
+
+#: admin/views/generator.php:95
+#, php-format
+msgid "Get your %s API key"
+msgstr ""
+
+#: admin/views/generator.php:103
+msgid "Do not remember (keep for this browser session only)"
+msgstr ""
+
+#: admin/views/generator.php:110 admin/views/generator.php:112
+msgid "Model"
+msgstr ""
+
+#: admin/views/generator.php:113
+msgid "Click the model you prefer. After the connection test, the card of the model you chose shows whether your key lists it."
+msgstr ""
+
+#: admin/views/generator.php:114
+msgid "Using the API is billed by the provider, and some models are only open to paid accounts: a free plan usually gives access to the lightest models only. A green connection test only means that the model is listed for your key, not that it is free of charge or not busy."
+msgstr ""
+
+#: admin/views/generator.php:116
+msgid "Other model (advanced): type its exact name"
+msgstr ""
+
+#: admin/views/generator.php:126
+msgid "Test connection and save the key"
+msgstr ""
+
+#: admin/views/generator.php:127
+msgid "Erase key"
+msgstr ""
+
+#: admin/views/generator.php:135
+msgid "Article generator"
+msgstr ""
+
+#: admin/views/generator.php:140
+msgid "Article type"
+msgstr ""
+
+#: admin/views/generator.php:143
+msgid "SEO guide (direct answers and FAQ)"
+msgstr ""
+
+#: admin/views/generator.php:144
+msgid "News analysis (lead, sections, tips, conclusion)"
+msgstr ""
+
+#: admin/views/generator.php:151
+msgid "e.g. follow up an unpaid invoice"
+msgstr ""
+
+#: admin/views/generator.php:152
+msgid "A short search phrase of 2 to 4 words, not a full sentence or a headline. Example: AI Act transparency."
+msgstr ""
+
+#: admin/views/generator.php:156
+msgid "Secondary keywords"
+msgstr ""
+
+#: admin/views/generator.php:158
+msgid "e.g. reminder e-mail, late payment penalties"
+msgstr ""
+
+#: admin/views/generator.php:159
+msgid "Optional, separated by commas."
+msgstr ""
+
+#: admin/views/generator.php:163
+msgid "Angle of this article"
+msgstr ""
+
+#: admin/views/generator.php:165
+msgid "e.g. For freelancers who have never chased a client. My experience: a friendly phone call often works better than a formal letter."
+msgstr ""
+
+#: admin/views/generator.php:166
+msgid "Optional, only for this article: who is it for, what should the reader learn, and your own experience, examples or key points to include. This is what makes the article unique and not generic: the AI builds the article around it. Your tone and instructions for all articles (Flow Assistant SEO > Settings) are applied too. (1000 characters maximum)"
+msgstr ""
+
+#: admin/views/generator.php:170
+msgid "Source"
+msgstr ""
+
+#: admin/views/generator.php:173
+msgid "Paste the text of the news article (not only the alert title). The AI relies only on this text for facts, figures and names. Required for the \"News analysis\" type, optional for the \"SEO guide\" type."
+msgstr ""
+
+#: admin/views/generator.php:177 admin/views/generator.php:263
+msgid "Category"
+msgstr ""
+
+#: admin/views/generator.php:180
+msgid "Let the AI choose (recommended)"
+msgstr ""
+
+#: admin/views/generator.php:195 admin/views/generator.php:265
+msgid "Featured image"
+msgstr ""
+
+#: admin/views/generator.php:203
+msgid "Choose or upload an image"
+msgstr ""
+
+#: admin/views/generator.php:204
+msgid "Remove the image"
+msgstr ""
+
+#: admin/views/generator.php:206
+msgid "Optional. A landscape image (wider than tall), from your media library or uploaded from your computer."
+msgstr ""
+
+#: admin/views/generator.php:210
+msgid "Article language"
+msgstr ""
+
+#: admin/views/generator.php:220
+msgid "Length"
+msgstr ""
+
+#: admin/views/generator.php:231 admin/views/settings.php:92
+msgid "Elementor"
+msgstr ""
+
+#: admin/views/generator.php:235
+msgid "Create the article with Elementor widgets (Heading and Text Editor)"
+msgstr ""
+
+#: admin/views/generator.php:237
+msgid "Each title becomes a Heading widget and the text under it a Text Editor widget. The design of the model page chosen in the settings is reused, if there is one."
+msgstr ""
+
+#: admin/views/generator.php:244
+msgid "Generate a draft"
+msgstr ""
+
+#: admin/views/generator.php:245
+msgid "Cancel"
+msgstr ""
+
+#: admin/views/generator.php:246
+msgid "Try saving again"
+msgstr ""
+
+#: admin/views/generator.php:253
+msgid "Draft created"
+msgstr ""
+
+#: admin/views/generator.php:255
+msgid "Title"
+msgstr ""
+
+#: admin/views/generator.php:257
+msgid "Slug"
+msgstr ""
+
+#: admin/views/generator.php:267
+msgid "Language"
+msgstr ""
+
+#: admin/views/generator.php:269
+msgid "SEO plugin"
+msgstr ""
+
+#: admin/views/generator.php:271
+msgid "Cost of this article"
+msgstr ""
+
+#: admin/views/generator.php:275
+msgid "Edit with Elementor"
+msgstr ""
+
+#: admin/views/generator.php:276
+msgid "Edit the draft"
+msgstr ""
+
+#: admin/views/generator.php:278
+msgid "Go to the link suggestions"
+msgstr ""
+
+#: admin/views/generator.php:280
+msgid "Generate another"
+msgstr ""
+
+#: admin/views/generator.php:284
+msgid "AI-generated content must be reviewed and corrected before publication. The article is created as a draft and is never published automatically."
+msgstr ""
+
+#: admin/views/settings.php:15
+msgid "To write an article, open the generator: connect your AI key, choose a topic and the plugin creates a draft with its SEO title, meta description, category, featured image and Elementor layout."
+msgstr ""
+
+#: admin/views/settings.php:18
+msgid "Before you start:"
+msgstr ""
+
+#: admin/views/settings.php:19
+msgid "set the options below (language, length, tone, Elementor model...) or keep the default values, then click \"Save Changes\" at the bottom of this page. Only after that, click the button below or open Flow Assistant SEO > Generate an article in the left menu. Settings that are not saved are not taken into account by the generator."
+msgstr ""
+
+#: admin/views/settings.php:22
+msgid "Open the article generator"
+msgstr ""
+
+#: admin/views/settings.php:28
+msgid "The settings below apply to the whole site. The AI provider, the API key and the model are not set here: each user enters them in their own browser in the generator (Flow Assistant SEO > Generate an article)."
+msgstr ""
+
+#: admin/views/settings.php:34
+msgid "Article generation"
+msgstr ""
+
+#: admin/views/settings.php:37
+msgid "Default article language"
+msgstr ""
+
+#: admin/views/settings.php:44
+msgid "Can be changed for each article."
+msgstr ""
+
+#: admin/views/settings.php:48
+msgid "Default article length"
+msgstr ""
+
+#: admin/views/settings.php:58
+msgid "Tone and instructions for all articles"
+msgstr ""
+
+#: admin/views/settings.php:60
+msgid "e.g. Audience: owners of small businesses, beginners. Friendly and reassuring tone. Give concrete examples from everyday work. I am an accountant with 15 years of experience: write as an expert who explains simply."
+msgstr ""
+
+#: admin/views/settings.php:61
+msgid "Permanent instructions, applied to every generated article: audience, tone, tools to mention, call to action... Example: \"Use a friendly tone. Audience: craftspeople.\" For the subject of a single article, use the \"Angle of this article\" field of the generator. (1000 characters maximum)"
+msgstr ""
+
+#: admin/views/settings.php:65
+msgid "FAQ"
+msgstr ""
+
+#: admin/views/settings.php:70
+msgid "Show the FAQ as questions that open with a click"
+msgstr ""
+
+#: admin/views/settings.php:72
+msgid "The reader sees only the questions and clicks one to read its answer. Works with every editor (Gutenberg, Elementor, WPBakery, classic editor). Applies to the articles generated after this setting is saved."
+msgstr ""
+
+#: admin/views/settings.php:76
+msgid "Who can generate articles"
+msgstr ""
+
+#: admin/views/settings.php:86
+msgid "Only the ticked roles can generate articles. If no role is ticked, the administrators keep the access. Administrators can always change these settings. Each user needs their own API key."
+msgstr ""
+
+#: admin/views/settings.php:95
+msgid "Model page"
+msgstr ""
+
+#: admin/views/settings.php:99
+msgid "None (simple default layout)"
+msgstr ""
+
+#: admin/views/settings.php:104
+msgid "Optional. Choose a draft or private page built with Elementor, or an Elementor template, that contains a Heading widget and a Text Editor widget: generated articles reuse its design (fonts, colours, spacing, layout). Its own titles and texts are replaced by the article. Published pages and posts are not listed: keep your model page as a draft."
+msgstr ""
+
+#: admin/views/settings.php:106
+msgid "Elementor is not active on this site."
+msgstr ""
+
+#: admin/views/settings.php:112
+msgid "Layout without a model page"
+msgstr ""
+
+#: admin/views/settings.php:117
+msgid "Full width, without sidebar"
+msgstr ""
+
+#: admin/views/settings.php:121
+msgid "Layout of the theme, with its sidebar if it has one"
+msgstr ""
+
+#: admin/views/settings.php:124
+msgid "Used when the model page is \"None\". With a model page, the layout of that page is copied instead."
+msgstr ""
+
+#: admin/views/settings.php:129
+msgid "Theme title"
+msgstr ""
+
+#: admin/views/settings.php:134
+msgid "Hide the title printed by the theme on articles created with Elementor"
+msgstr ""
+
+#: admin/views/settings.php:136
+msgid "These articles already show their title in a Heading widget (H1). Without this option, the title appears twice. Works out of the box with OceanWP, Astra, GeneratePress and Hello Elementor; other themes use a style rule."
+msgstr ""
+
+#: flow-assistant-seo.php:41
+msgid "Flow Assistant SEO requires PHP 7.4 or higher."
+msgstr ""
+
+#: includes/class-article-generator.php:115
+msgid "The article is too long to be saved. Choose a shorter length and try again."
+msgstr ""
+
+#: includes/class-article-generator.php:122
+msgid "The article is empty."
+msgstr ""
+
+#: includes/class-article-generator.php:162
+msgid "The image was not used: it is not available."
+msgstr ""
+
+#: includes/class-article-generator.php:166
+msgid "The image was not used: it is not a landscape image (wider than tall)."
+msgstr ""
+
+#: includes/class-generator-page.php:26 includes/class-generator-page.php:27
+msgid "Generate an article"
+msgstr ""
+
+#: includes/class-generator-page.php:43
+msgid "Most capable"
+msgstr ""
+
+#: includes/class-generator-page.php:44
+msgid "Very capable"
+msgstr ""
+
+#: includes/class-generator-page.php:45
+msgid "Balanced (recommended)"
+msgstr ""
+
+#: includes/class-generator-page.php:46
+msgid "Fast and economical"
+msgstr ""
+
+#: includes/class-generator-page.php:47
+msgid "Fast, economical and reliable (recommended)"
+msgstr ""
+
+#: includes/class-generator-page.php:48
+msgid "Needs a paid API plan (billing enabled with Google)."
+msgstr ""
+
+#: includes/class-generator-page.php:49
+msgid "Recent model: it may be busy and answer with an error. Try again later or choose another model."
+msgstr ""
+
+#: includes/class-generator-page.php:54
+msgid "Claude (Anthropic)"
+msgstr ""
+
+#: includes/class-generator-page.php:86
+msgid "OpenAI"
+msgstr ""
+
+#: includes/class-generator-page.php:118
+msgid "Gemini (Google)"
+msgstr ""
+
+#: includes/class-generator-page.php:178
+msgid "Generation cancelled."
+msgstr ""
+
+#: includes/class-generator-page.php:179
+msgid "The article was cut off because it was too long. Choose a shorter length and try again."
+msgstr ""
+
+#: includes/class-generator-page.php:180
+msgid "The AI did not return a usable article. Try again."
+msgstr ""
+
+#: includes/class-generator-page.php:182
+#, php-format
+msgid "The provider is busy (%1$s). New attempt in %2$s seconds... A failed attempt costs nothing."
+msgstr ""
+
+#: includes/class-generator-page.php:183
+msgid "Your account is on the free plan of the provider, which does not include this model (429). Enable billing with the provider, or choose another model."
+msgstr ""
+
+#: includes/class-generator-page.php:184
+msgid "This model is not available for your account (404). Choose another model."
+msgstr ""
+
+#: includes/class-generator-page.php:185
+msgid "The provider rejected this API key. Check that it is correct and still active."
+msgstr ""
+
+#: includes/class-generator-page.php:186
+msgid "The provider denied access (403). Check the permissions of this key."
+msgstr ""
+
+#: includes/class-generator-page.php:187
+msgid "Too many requests, or no credit left (429). Check your account with the provider."
+msgstr ""
+
+#: includes/class-generator-page.php:189
+#, php-format
+msgid "The provider is temporarily unavailable (%s). Try again later."
+msgstr ""
+
+#: includes/class-generator-page.php:191
+#, php-format
+msgid "This Gemini model is overloaded at Google (%s), even after several attempts. Choose Gemini 3.5 Flash-Lite or another provider (Claude, OpenAI), then start again. What you entered is kept."
+msgstr ""
+
+#: includes/class-generator-page.php:193
+#, php-format
+msgid "Unexpected answer from the provider (%s)."
+msgstr ""
+
+#: includes/class-generator-page.php:194
+msgid "Could not reach the provider. Check your internet connection, or a firewall or security policy that blocks the request."
+msgstr ""
+
+#: includes/class-generator-page.php:217
+#, php-format
+msgid "Values kept in the Flow Assistant SEO box of the article: copy them into %s with the \"Copy\" buttons. Automatic filling is included in the Pro version."
+msgstr ""
+
+#: includes/class-generator-page.php:219
+msgid "No supported SEO plugin detected. The values are kept in the Flow Assistant SEO box of the article."
+msgstr ""
+
+#: includes/class-generator-page.php:250
+#, php-format
+msgid "Generating the article... %s s. Keep this page open."
+msgstr ""
+
+#: includes/class-generator-page.php:251
+msgid "Save or enter your API key in the AI connection panel first."
+msgstr ""
+
+#: includes/class-generator-page.php:252
+msgid "Choose a model in the AI connection panel first."
+msgstr ""
+
+#: includes/class-generator-page.php:253
+msgid "Enter a main keyword."
+msgstr ""
+
+#: includes/class-generator-page.php:254
+msgid "Choose the featured image"
+msgstr ""
+
+#: includes/class-generator-page.php:255
+msgid "Use this image"
+msgstr ""
+
+#: includes/class-generator-page.php:256
+msgid "Please choose a landscape image (wider than tall)."
+msgstr ""
+
+#: includes/class-generator-page.php:257
+msgid "None"
+msgstr ""
+
+#: includes/class-generator-page.php:258
+msgid "Set as featured image"
+msgstr ""
+
+#: includes/class-generator-page.php:259
+msgid "The media library could not be loaded. Reload the page."
+msgstr ""
+
+#: includes/class-generator-page.php:260
+msgid "For a news analysis, paste the text of the news article in the \"Source\" field (at least 300 characters), not only the alert title."
+msgstr ""
+
+#: includes/class-generator-page.php:261
+msgid "Creating the draft..."
+msgstr ""
+
+#: includes/class-generator-page.php:263
+#, php-format
+msgid "The article was generated but the draft could not be created: %s. Use \"Try saving again\"."
+msgstr ""
+
+#: includes/class-generator-page.php:264
+msgid "Draft created. Review it before publishing."
+msgstr ""
+
+#: includes/class-generator-page.php:266
+#, php-format
+msgid "Values written into %s"
+msgstr ""
+
+#: includes/class-generator-page.php:268
+msgid "Testing the connection..."
+msgstr ""
+
+#: includes/class-generator-page.php:269
+msgid "Listed for your key"
+msgstr ""
+
+#: includes/class-generator-page.php:270
+msgid "Not listed for this key"
+msgstr ""
+
+#: includes/class-generator-page.php:272
+#, php-format
+msgid "This model name does not belong to %s. Click one of the cards, or type a valid model name."
+msgstr ""
+
+#: includes/class-generator-page.php:274
+#, php-format
+msgid "Connection successful. Models available: %d."
+msgstr ""
+
+#: includes/class-generator-page.php:275
+msgid "Enter an API key first."
+msgstr ""
+
+#: includes/class-generator-page.php:276
+msgid "Key saved in this browser."
+msgstr ""
+
+#: includes/class-generator-page.php:277
+msgid "Key saved for this browser session only."
+msgstr ""
+
+#: includes/class-generator-page.php:278
+msgid "Your browser refused to store the key. Check that site data is not blocked."
+msgstr ""
+
+#: includes/class-generator-page.php:279
+msgid "Key erased from this browser."
+msgstr ""
+
+#: includes/class-generator-page.php:280
+msgid "A key is saved in this browser for this provider."
+msgstr ""
+
+#: includes/class-generator-page.php:281
+msgid "A key is saved for this browser session only."
+msgstr ""
+
+#: includes/class-generator-page.php:282
+msgid "No key saved in this browser for this provider."
+msgstr ""
+
+#: includes/class-generator-page.php:284
+#, php-format
+msgid "Estimated cost of this article with %1$s: about %2$s to %3$s, billed by your AI provider on your account. Indicative: the exact amount is on the invoice of your provider."
+msgstr ""
+
+#: includes/class-generator-page.php:286
+#, php-format
+msgid "Estimated cost of this article with %1$s: less than %2$s, billed by your AI provider on your account."
+msgstr ""
+
+#: includes/class-generator-page.php:287
+msgid "No cost estimate for this model: see the price list of your AI provider."
+msgstr ""
+
+#: includes/class-generator-page.php:289
+#, php-format
+msgid "About %s, calculated from the tokens used and the public prices of the provider (indicative)."
+msgstr ""
+
+#: includes/class-generator-page.php:290
+msgid "Not available for this model."
+msgstr ""
+
+#: includes/class-generator-page.php:306 includes/class-settings.php:344
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/class-meta-box.php:60 includes/class-settings.php:203 includes/class-settings.php:204
+msgid "Flow Assistant SEO"
+msgstr ""
+
+#: includes/class-meta-box.php:80
+#, php-format
+msgid "Saved in this box. Copy the values into %s by hand."
+msgstr ""
+
+#: includes/class-meta-box.php:82
+msgid "Saved in this box. No supported SEO plugin is active: copy the values by hand where you need them."
+msgstr ""
+
+#: includes/class-meta-box.php:93
+msgid "Copied."
+msgstr ""
+
+#: includes/class-meta-box.php:94
+msgid "Could not copy. Select the text and copy it by hand."
+msgstr ""
+
+#: includes/class-meta-box.php:95
+msgid "Saving..."
+msgstr ""
+
+#: includes/class-meta-box.php:97
+#, php-format
+msgid "Saved and sent to %s. The page reloads to show the new values..."
+msgstr ""
+
+#: includes/class-meta-box.php:99
+msgid "Could not save the values."
+msgstr ""
+
+#: includes/class-meta-box.php:101 includes/class-meta-box.php:124
+#, php-format
+msgid "%1$d characters (recommended maximum: %2$d)"
+msgstr ""
+
+#: includes/class-meta-box.php:104
+msgid "The featured image had no alternative text: it now has the main keyword."
+msgstr ""
+
+#: includes/class-meta-box.php:118
+msgid "Copy"
+msgstr ""
+
+#: includes/class-meta-box.php:146
+msgid "These values were saved with the article. You can edit them, copy them or save them again."
+msgstr ""
+
+#: includes/class-meta-box.php:148
+msgid "These values were saved with the article. You can edit them or ask the AI for a new proposal."
+msgstr ""
+
+#: includes/class-meta-box.php:150
+msgid "Main keyword, SEO title and meta description of this article. Ask the AI for a proposal, review it, then save it."
+msgstr ""
+
+#: includes/class-meta-box.php:156
+#, php-format
+msgid "Copy them into %s with the \"Copy\" buttons. Automatic filling is included in the Pro version."
+msgstr ""
+
+#: includes/class-meta-box.php:159
+msgid "No supported SEO plugin (Yoast SEO, Rank Math, SEOPress) is active: copy them by hand where you need them."
+msgstr ""
+
+#: includes/class-meta-box.php:163 admin/views/generator.php:149
+msgid "Main keyword"
+msgstr ""
+
+#: includes/class-meta-box.php:165 admin/views/generator.php:259
+msgid "SEO title"
+msgstr ""
+
+#: includes/class-meta-box.php:166 admin/views/generator.php:261
+msgid "Meta description"
+msgstr ""
+
+#: includes/class-meta-box.php:168
+msgid "Slug (already applied to this article)"
+msgstr ""
+
+#: includes/class-meta-box.php:177
+msgid "Save"
+msgstr ""
+
+#: includes/class-meta-box.php:180
+#, php-format
+msgid "Save and send to %s"
+msgstr ""
+
+#: includes/class-meta-box.php:186
+msgid "The AI reads the last saved version of the article: update the article first if you changed it. After saving, the page reloads so that the SEO plugin shows the new values. A featured image without alternative text receives the main keyword."
+msgstr ""
+
+#: includes/class-meta-box.php:188
+msgid "After saving, the page reloads so that the SEO plugin shows the new values. A featured image without alternative text receives the main keyword."
+msgstr ""
+
+#: includes/class-meta-box.php:190
+msgid "Saving keeps these values with the article. A featured image without alternative text receives the main keyword."
+msgstr ""
+
+#: includes/class-meta-box.php:197
+#, php-format
+msgid "Article language: %s"
+msgstr ""
+
+#: includes/class-privacy.php:41
+msgid "The Flow Assistant SEO plugin helps write articles with an AI and suggests internal links. It collects no data about the visitors of the site, sets no cookie on the public site and sends no data to the author of the plugin without the agreement of an administrator (see \"Licences and updates\" below)."
+msgstr ""
+
+#: includes/class-privacy.php:43
+msgid "The Flow Assistant SEO plugin helps write articles with an AI. It collects no data about the visitors of the site, sets no cookie on the public site and sends no data to the author of the plugin without the agreement of an administrator (see \"Licences and updates\" below)."
+msgstr ""
+
+#: includes/class-privacy.php:46
+msgid "What the plugin keeps on the site"
+msgstr ""
+
+#: includes/class-privacy.php:49
+msgid "The plugin settings (language, tone, Elementor model, etc.), in the database of the site."
+msgstr ""
+
+#: includes/class-privacy.php:50
+msgid "For each article created or edited with the plugin: the SEO title, the meta description, the main keyword and the language of the article. These values stay saved with the article and are not linked to personal data of visitors."
+msgstr ""
+
+#: includes/class-privacy.php:51
+msgid "The plugin does not save the API key, the texts sent to the AI or the answers received. Only the created article is kept, like any WordPress article."
+msgstr ""
+
+#: includes/class-privacy.php:55
+msgid "What the plugin keeps in the browser of the user"
+msgstr ""
+
+#: includes/class-privacy.php:58
+msgid "The API key of the user for the chosen AI provider, with the chosen provider and model. They are saved in the browser storage (localStorage), or only for the current session if the user ticks \"Do not remember\"."
+msgstr ""
+
+#: includes/class-privacy.php:59
+msgid "The key is never sent to the server of the site or to the author of the plugin. It is only sent to the chosen AI provider."
+msgstr ""
+
+#: includes/class-privacy.php:60
+msgid "The user can delete the key at any time with the \"Erase key\" button. It can be read by anyone who has access to this browser and by a malicious browser extension: use it on a trusted computer, with a dedicated key and a spending limit."
+msgstr ""
+
+#: includes/class-privacy.php:64
+msgid "What is sent to the AI providers"
+msgstr ""
+
+#: includes/class-privacy.php:65
+msgid "When the user generates an article, their browser sends directly to the chosen provider (Anthropic, OpenAI or Google):"
+msgstr ""
+
+#: includes/class-privacy.php:68
+msgid "the main keyword, the secondary keywords and the angle entered;"
+msgstr ""
+
+#: includes/class-privacy.php:69
+msgid "the source text pasted in the \"Source\" field, if any;"
+msgstr ""
+
+#: includes/class-privacy.php:70
+msgid "the names of the categories of the site and the tone instructions entered in the settings;"
+msgstr ""
+
+#: includes/class-privacy.php:71
+msgid "the requested language and length, and the API key for authentication."
+msgstr ""
+
+#: includes/class-privacy.php:75
+msgid "When the user clicks \"Propose with AI\" on the edit screen of an article, their browser sends the title and the text of this article (its last saved version) to the chosen provider, with the language and the tone instructions, to receive a main keyword, an SEO title and a meta description."
+msgstr ""
+
+#: includes/class-privacy.php:77
+msgid "The connection test only sends the API key, to ask the provider for its list of models."
+msgstr ""
+
+#: includes/class-privacy.php:78
+msgid "Do not paste personal data in these fields (names, addresses, contact details, information about customers): it would be sent to the provider."
+msgstr ""
+
+#: includes/class-privacy.php:79
+msgid "These providers process this data under their own terms. The user is responsible for the account and the key they use:"
+msgstr ""
+
+#: includes/class-privacy.php:90
+msgid "The search for internal links is done on the server of the site, without sending any content to an external service."
+msgstr ""
+
+#: includes/class-privacy.php:93
+msgid "Licences and updates (Freemius)"
+msgstr ""
+
+#: includes/class-privacy.php:94
+msgid "The licences, payments and updates of the Pro version are handled by the Freemius service. Nothing is sent to Freemius as long as no administrator connects the site to Freemius (Account page of the plugin) or activates a Pro licence. Then, the address of the site, the name and e-mail address of the administrator and technical information (versions of WordPress, PHP and the plugin, language of the site) are sent to Freemius, and shared with the author of the plugin. The list of plugins and themes is only sent if the administrator allows it."
+msgstr ""
+
+#: includes/class-privacy.php:101
+msgid "Who has access to what"
+msgstr ""
+
+#: includes/class-privacy.php:103
+msgid "Only the authorized users of the site (roles chosen in the settings) can use the generator and the link suggestions."
+msgstr ""
+
+#: includes/class-privacy.php:105
+msgid "Only the authorized users of the site (roles chosen in the settings) can use the generator."
+msgstr ""
+
+#: includes/class-privacy.php:108
+msgid "Retention period"
+msgstr ""
+
+#: includes/class-privacy.php:109
+msgid "The values saved with the articles follow the life of the article. The plugin settings are deleted when the plugin is uninstalled (the values saved with each article stay). The API key stays in the browser until the user erases it or clears the site data in their browser."
+msgstr ""
+
+#: includes/class-settings.php:33
+msgid "French"
+msgstr ""
+
+#: includes/class-settings.php:34
+msgid "Portuguese"
+msgstr ""
+
+#: includes/class-settings.php:35
+msgid "Spanish"
+msgstr ""
+
+#: includes/class-settings.php:36
+msgid "English"
+msgstr ""
+
+#: includes/class-settings.php:42
+msgid "Short (about 700 words)"
+msgstr ""
+
+#: includes/class-settings.php:43
+msgid "Medium (about 1100 words)"
+msgstr ""
+
+#: includes/class-settings.php:44
+msgid "Long (about 1600 words)"
+msgstr ""
+
+#: includes/class-settings.php:214 includes/class-settings.php:262
+msgid "Settings"
+msgstr ""
+
+#: includes/class-settings.php:266
+msgid "Get Flow Assistant SEO Pro"
+msgstr ""
+
+#: includes/class-settings.php:277
+msgid "Get Pro"
+msgstr ""
+
+#: includes/class-settings.php:307
+msgid "Flow Assistant SEO is installed."
+msgstr ""
+
+#: includes/class-settings.php:309
+msgid "Everything is in the \"Flow Assistant SEO\" menu of the left bar. Start with the settings: language, length and above all \"Tone and instructions for all articles\" (your audience, your expertise, your style). This is what makes the articles fit your site. Then open \"Generate an article\"."
+msgstr ""
+
+#: includes/class-settings.php:310
+msgid "1. Set up the plugin"
+msgstr ""
+
+#: includes/class-settings.php:311
+msgid "2. Generate my first article"
+msgstr ""
+
+#: includes/class-settings.php:313
+msgid "The article generator is in the \"Flow Assistant SEO\" menu of the left bar."
+msgstr ""
+
+#: includes/class-settings.php:314
+msgid "Generate my first article"
+msgstr ""
+
+#: includes/class-settings.php:316
+msgid "Hide this message"
+msgstr ""
+
+#: includes/class-settings.php:325
+msgid "Support"
+msgstr ""
+
+#: includes/class-settings.php:336
+msgid "Need help? Write to"
+msgstr ""
+
+#: includes/class-settings.php:338
+msgid "Never send your API key or your passwords."
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:28
+msgid "Internal link suggestions"
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:56
+msgid "Analysing the articles of the site..."
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:58
+#, php-format
+msgid "Internal links in this article: %1$s of %2$s allowed. Suggestions found: %3$s."
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:59
+msgid "The maximum number of internal links is reached: no more suggestions."
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:60
+msgid "No suggestion: no other article of the same language shares enough words with this one, or the matching words are already linked or inside a title."
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:61
+msgid "Insert the link"
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:62
+msgid "Inserting..."
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:63
+msgid "Link inserted and checked in the saved article. Use \"See the link in the article\" to see it, then reload this page before editing the article."
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:64
+msgid "Added in the Elementor text widget."
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:65
+msgid "Added in the article content."
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:66
+msgid "See the link in the article"
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:67
+msgid "Inserted"
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:68
+msgid "The request failed. Check your connection and try again."
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:69
+msgid "Relevance"
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:70
+msgid "Link text"
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:71
+msgid "Position in the article"
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:81
+msgid "How does it work?"
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:82
+msgid "An internal link leads the reader from this article to another article of your site. It helps Google understand your site and keeps your readers longer."
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:84
+msgid "Save this article first: the analysis reads its last saved version."
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:85
+msgid "Click \"Analyse\". The plugin looks for expressions of this article that match the title or the main keyword of your other published articles of the same language."
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:86
+msgid "For each suggestion, check the link text and the target article: they must talk about the same thing."
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:87
+msgid "Click \"Insert the link\": the link is written directly into the saved article, there is nothing else to save."
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:88
+msgid "Reload this page before editing the article again, otherwise the editor would save its old version without the link."
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:90
+msgid "No suggestion? You need other published articles on close topics. The \"Quality of the suggestions\" slider gives more suggestions towards \"Permissive\"."
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:93
+msgid "Quality of the suggestions"
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:94
+msgid "Strict"
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:96
+msgid "Permissive"
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:100
+msgid "Analyse"
+msgstr ""
+
+#: pro__premium_only/includes/class-links-box.php:101
+msgid "Preview with internal links outlined"
+msgstr ""
+
+#: pro__premium_only/includes/class-links-highlight.php:60
+#, php-format
+msgid "Preview: internal links in the text (dashed orange outline): %d"
+msgstr ""
+
+#: pro__premium_only/includes/class-links-highlight.php:61
+msgid "Show or hide the outline"
+msgstr ""
+
+#: pro__premium_only/includes/class-links-rest.php:53 includes/class-rest-endpoints.php:93
+msgid "Invalid request."
+msgstr ""
+
+#: pro__premium_only/includes/class-links-settings.php:22
+msgid "Underlined and bold"
+msgstr ""
+
+#: pro__premium_only/includes/class-links-settings.php:23
+msgid "Highlighted (soft yellow background)"
+msgstr ""
+
+#: pro__premium_only/includes/class-links-settings.php:24
+msgid "Theme style (no change)"
+msgstr ""
+
+#: pro__premium_only/includes/class-links-settings.php:30
+msgid "Posts"
+msgstr ""
+
+#: pro__premium_only/includes/class-links-settings.php:31
+msgid "Pages"
+msgstr ""
+
+#: pro__premium_only/includes/class-links.php:755
+msgid "Article not found."
+msgstr ""
+
+#: pro__premium_only/includes/class-links.php:900
+msgid "This link cannot be inserted."
+msgstr ""
+
+#: pro__premium_only/includes/class-links.php:906
+msgid "The maximum number of internal links is reached for this article."
+msgstr ""
+
+#: pro__premium_only/includes/class-links.php:909
+msgid "This article already links to this page."
+msgstr ""
+
+#: pro__premium_only/includes/class-links.php:967
+msgid "The link could not be saved in the article."
+msgstr ""
+
+#: pro__premium_only/includes/class-links.php:971
+msgid "The text was not found in the article. It may have changed: analyse again."
+msgstr ""
+
+#: pro__premium_only/includes/class-seo-optimizer.php:76
+msgid "The AI did not return usable SEO fields. Try again."
+msgstr ""
+
+#: pro__premium_only/includes/class-seo-optimizer.php:77
+msgid "The answer of the AI was cut off. Try again, or choose another model."
+msgstr ""
+
+#: pro__premium_only/includes/class-seo-optimizer.php:92
+#, php-format
+msgid "The AI reads the article (%1$s, %2$s)... Keep this page open."
+msgstr ""
+
+#: pro__premium_only/includes/class-seo-optimizer.php:93
+msgid "Proposal ready. Review it, edit it if needed, then click the save button. Nothing is saved yet."
+msgstr ""
+
+#: pro__premium_only/includes/class-seo-optimizer.php:94
+msgid "The article has no text yet. Write and save it first: the AI reads the saved version."
+msgstr ""
+
+#: pro__premium_only/includes/class-seo-optimizer.php:96
+#, php-format
+msgid "No API key is saved in this browser for %s. Save it in the AI connection panel of the \"Generate an article\" page, then come back."
+msgstr ""
+
+#: pro__premium_only/includes/class-seo-optimizer.php:98
+msgid "Open the AI connection panel"
+msgstr ""
+
+#: pro__premium_only/includes/class-seo-optimizer.php:110
+#, php-format
+msgid "Words in the keyword: %d (recommended: 2 to 4)"
+msgstr ""
+
+#: pro__premium_only/includes/class-seo-optimizer.php:112
+#, php-format
+msgid "In the introduction (first paragraph): %s"
+msgstr ""
+
+#: pro__premium_only/includes/class-seo-optimizer.php:114
+#, php-format
+msgid "In the text: %1$d times (recommended: at least %2$d)"
+msgstr ""
+
+#: pro__premium_only/includes/class-seo-optimizer.php:116
+#, php-format
+msgid "In the subheadings (H2, H3): %1$d of %2$d (recommended: at least one, not all)"
+msgstr ""
+
+#: pro__premium_only/includes/class-seo-optimizer.php:117
+msgid "The article has no H2 or H3 subheading."
+msgstr ""
+
+#: pro__premium_only/includes/class-seo-optimizer.php:119
+#, php-format
+msgid "In the SEO title: %s"
+msgstr ""
+
+#: pro__premium_only/includes/class-seo-optimizer.php:121
+#, php-format
+msgid "In the meta description: %s"
+msgstr ""
+
+#: pro__premium_only/includes/class-seo-optimizer.php:122
+msgid "yes"
+msgstr ""
+
+#: pro__premium_only/includes/class-seo-optimizer.php:123
+msgid "no"
+msgstr ""
+
+#: pro__premium_only/includes/class-seo-optimizer.php:133
+msgid "The exact keyword is looked for in the last saved version of the article, as the SEO analysis of Yoast SEO does. Add it yourself to the text where it is missing."
+msgstr ""
+
+#: pro__premium_only/includes/class-seo-optimizer.php:140
+msgid "Propose with AI"
+msgstr ""
+
+#: pro__premium_only/views/settings-links.php:6 includes/class-privacy.php:89
+msgid "Internal links"
+msgstr ""
+
+#: pro__premium_only/views/settings-links.php:9
+msgid "Maximum internal links per article"
+msgstr ""
+
+#: pro__premium_only/views/settings-links.php:12
+msgid "Too many internal links can hurt your SEO. 5 is a good starting point."
+msgstr ""
+
+#: pro__premium_only/views/settings-links.php:16
+msgid "Suggestion quality"
+msgstr ""
+
+#: pro__premium_only/views/settings-links.php:19
+msgid "1 = strict (only very close articles), 5 = permissive (more suggestions, even if the link is less relevant). Internal links between articles of the same category do not need to be perfect: 3 or 4 is a good choice. You can also change it for each analysis in the article."
+msgstr ""
+
+#: pro__premium_only/views/settings-links.php:23
+msgid "Same category"
+msgstr ""
+
+#: pro__premium_only/views/settings-links.php:28
+msgid "Only suggest articles of the same category as the article being edited"
+msgstr ""
+
+#: pro__premium_only/views/settings-links.php:30
+msgid "This builds links between articles of the same theme. The default category is ignored when an article has another one."
+msgstr ""
+
+#: pro__premium_only/views/settings-links.php:34
+msgid "Link style"
+msgstr ""
+
+#: pro__premium_only/views/settings-links.php:41
+msgid "How the internal links added by the plugin look to your readers, so that they can see them. Applies to the links added from now on."
+msgstr ""
+
+#: pro__premium_only/views/settings-links.php:45
+msgid "Excluded content (IDs)"
+msgstr ""
+
+#: pro__premium_only/views/settings-links.php:48
+msgid "IDs of pages or posts that must never receive links (legal notice, contact, cart...), separated by commas. The ID appears in the address bar when you edit a page (post=123)."
+msgstr ""
+
+#: pro__premium_only/views/settings-links.php:52
+msgid "Content types analysed"
+msgstr ""

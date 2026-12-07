@@ -1,0 +1,970 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Flow Assistant SEO\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-09-21 12:00+0000\n"
+"Last-Translator: Flow Assistant SEO\n"
+"Language-Team: Spanish\n"
+"Language: es_ES\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: flow-assistant-seo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Getting started"
+msgstr "Primeros pasos"
+
+msgid "Follow these steps to create your first article."
+msgstr "Sigue estos pasos para crear tu primer artículo."
+
+msgid "Plugin settings (language, tone, Elementor model, internal links)"
+msgstr "Ajustes del plugin (idioma, tono, modelo de Elementor, enlaces internos)"
+
+msgid "Plugin settings (language, tone, Elementor model)"
+msgstr "Ajustes del plugin (idioma, tono, modelo de Elementor)"
+
+msgid "Choose an AI provider, paste your API key and click \"Test connection and save the key\"."
+msgstr "Elige un proveedor de IA, pega tu clave API y haz clic en «Probar la conexión y guardar la clave»."
+
+msgid "Choose your model by clicking one of the cards."
+msgstr "Elige tu modelo haciendo clic en una de las tarjetas."
+
+msgid "Choose the article type: SEO guide or news analysis."
+msgstr "Elige el tipo de artículo: guía SEO o análisis de actualidad."
+
+msgid "Enter a short main keyword (2 to 4 words) and, if you wish, secondary keywords."
+msgstr "Escribe una palabra clave principal corta (de 2 a 4 palabras) y, si quieres, palabras clave secundarias."
+
+msgid "Describe the angle of this article, according to the type of article you want to create. For a news analysis, paste the text of the news (about 300 words or more) in the Source field: the AI writes an original analysis from it, in its own words."
+msgstr "Describe el enfoque de este artículo según el tipo de artículo que quieras crear. Para un análisis de actualidad, pega el texto de la noticia (unas 300 palabras o más) en el campo Fuente: la IA redacta a partir de él un análisis original, con sus propias palabras."
+
+msgid "Choose the category or keep the default choice, the featured image, the language and the length of the text."
+msgstr "Elige la categoría o deja la elección por defecto, la imagen destacada, el idioma y la longitud del texto."
+
+msgid "If Elementor is installed, tick the Elementor box."
+msgstr "Si Elementor está instalado, marca la casilla Elementor."
+
+msgid "Click \"Generate a draft\". The article is saved as a draft: you will find it in your Posts."
+msgstr "Haz clic en «Generar un borrador». El artículo se guarda como borrador: lo encontrarás en tus Entradas."
+
+msgid "Read it, correct it and complete it if needed. Then open it with \"Edit\" to check the SEO: the Yoast SEO box below the article shows the SEO score, and the \"Internal link suggestions\" box lets you add internal links."
+msgstr "Léelo, corrígelo y complétalo si hace falta. Después ábrelo con «Editar» para revisar el SEO: la caja de Yoast SEO, debajo del artículo, muestra la puntuación SEO, y la caja «Sugerencias de enlaces internos» te permite añadir enlaces internos."
+
+msgid "Read it, correct it and complete it if needed. Then open it with \"Edit\": the Flow Assistant SEO box below the article gives the main keyword, the SEO title and the meta description, ready to copy into your SEO plugin."
+msgstr "Léelo, corrígelo y complétalo si hace falta. Después ábrelo con «Editar»: la caja Flow Assistant SEO, debajo del artículo, te da la palabra clave principal, el título SEO y la meta descripción, listos para copiar en tu plugin SEO."
+
+msgid "When everything is fine, click \"Publish\"."
+msgstr "Cuando todo esté bien, haz clic en «Publicar»."
+
+msgid "Open your latest draft at the internal link suggestions"
+msgstr "Abrir tu último borrador en las sugerencias de enlaces internos"
+
+msgid "AI connection"
+msgstr "Conexión con la IA"
+
+msgid "Your API key stays in this browser."
+msgstr "Tu clave API se queda en este navegador."
+
+msgid "It is never sent to this website's server or to the plugin author. It is sent only to the AI provider you choose. Use a dedicated key with a spending limit, and only on a computer you trust: a malicious browser extension could read it."
+msgstr "Nunca se envía al servidor de este sitio web ni al autor del plugin. Solo se envía al proveedor de IA que elijas. Usa una clave dedicada con un límite de gasto, y solo en un ordenador de confianza: una extensión maliciosa del navegador podría leerla."
+
+msgid "AI provider"
+msgstr "Proveedor de IA"
+
+msgid "API key"
+msgstr "Clave API"
+
+#, php-format
+msgid "Get your %s API key"
+msgstr "Obtener tu clave API %s"
+
+msgid "Do not remember (keep for this browser session only)"
+msgstr "No recordar (guardar solo durante esta sesión del navegador)"
+
+msgid "Model"
+msgstr "Modelo"
+
+msgid "Click the model you prefer. After the connection test, the card of the model you chose shows whether your key lists it."
+msgstr "Haz clic en el modelo que prefieras. Tras la prueba de conexión, la tarjeta del modelo elegido indica si tu clave lo incluye."
+
+msgid "Using the API is billed by the provider, and some models are only open to paid accounts: a free plan usually gives access to the lightest models only. A green connection test only means that the model is listed for your key, not that it is free of charge or not busy."
+msgstr "El uso de la API lo factura el proveedor, y algunos modelos solo están disponibles para cuentas de pago: un plan gratuito suele dar acceso únicamente a los modelos más ligeros. Una prueba de conexión en verde solo significa que el modelo figura en la lista de tu clave, no que sea gratuito ni que no esté saturado."
+
+msgid "Other model (advanced): type its exact name"
+msgstr "Otro modelo (avanzado): escribe su nombre exacto"
+
+msgid "Test connection and save the key"
+msgstr "Probar la conexión y guardar la clave"
+
+msgid "Erase key"
+msgstr "Borrar la clave"
+
+msgid "Article generator"
+msgstr "Generador de artículos"
+
+msgid "Article type"
+msgstr "Tipo de artículo"
+
+msgid "SEO guide (direct answers and FAQ)"
+msgstr "Guía SEO (respuestas directas y preguntas frecuentes)"
+
+msgid "News analysis (lead, sections, tips, conclusion)"
+msgstr "Análisis de actualidad (entradilla, secciones, consejos, conclusión)"
+
+msgid "e.g. follow up an unpaid invoice"
+msgstr "p. ej. reclamar una factura impagada"
+
+msgid "A short search phrase of 2 to 4 words, not a full sentence or a headline. Example: AI Act transparency."
+msgstr "Una búsqueda corta de 2 a 4 palabras, no una frase completa ni un titular. Ejemplo: transparencia ley de IA."
+
+msgid "Secondary keywords"
+msgstr "Palabras clave secundarias"
+
+msgid "e.g. reminder e-mail, late payment penalties"
+msgstr "p. ej. correo de recordatorio, intereses de demora"
+
+msgid "Optional, separated by commas."
+msgstr "Opcional, separadas por comas."
+
+msgid "Angle of this article"
+msgstr "Enfoque de este artículo"
+
+msgid "e.g. For freelancers who have never chased a client. My experience: a friendly phone call often works better than a formal letter."
+msgstr "p. ej. Para autónomos que nunca han reclamado un pago a un cliente. Mi experiencia: una llamada cordial suele funcionar mejor que una carta formal."
+
+msgid "Optional, only for this article: who is it for, what should the reader learn, and your own experience, examples or key points to include. This is what makes the article unique and not generic: the AI builds the article around it. Your tone and instructions for all articles (Flow Assistant SEO > Settings) are applied too. (1000 characters maximum)"
+msgstr "Opcional, solo para este artículo: a quién va dirigido, qué debe aprender el lector, y tu propia experiencia, tus ejemplos o los puntos clave que incluir. Es lo que hace que el artículo sea único y no genérico: la IA construye el artículo a su alrededor. También se aplican tu tono y tus instrucciones para todos los artículos (Flow Assistant SEO > Ajustes). (1000 caracteres como máximo)"
+
+msgid "Source"
+msgstr "Fuente"
+
+msgid "Paste the text of the news article (not only the alert title). The AI relies only on this text for facts, figures and names. Required for the \"News analysis\" type, optional for the \"SEO guide\" type."
+msgstr "Pega el texto de la noticia (no solo el título de la alerta). La IA se basa únicamente en este texto para los hechos, las cifras y los nombres. Obligatorio para el tipo «Análisis de actualidad», opcional para el tipo «Guía SEO»."
+
+msgid "Category"
+msgstr "Categoría"
+
+msgid "Let the AI choose (recommended)"
+msgstr "Dejar que la IA elija (recomendado)"
+
+msgid "Featured image"
+msgstr "Imagen destacada"
+
+msgid "Choose or upload an image"
+msgstr "Elige o sube una imagen"
+
+msgid "Remove the image"
+msgstr "Quitar la imagen"
+
+msgid "Optional. A landscape image (wider than tall), from your media library or uploaded from your computer."
+msgstr "Opcional. Una imagen horizontal (más ancha que alta), de tu biblioteca de medios o subida desde tu ordenador."
+
+msgid "Article language"
+msgstr "Idioma del artículo"
+
+msgid "Length"
+msgstr "Longitud"
+
+msgid "Elementor"
+msgstr "Elementor"
+
+msgid "Create the article with Elementor widgets (Heading and Text Editor)"
+msgstr "Crear el artículo con widgets de Elementor (Título y Editor de texto)"
+
+msgid "Each title becomes a Heading widget and the text under it a Text Editor widget. The design of the model page chosen in the settings is reused, if there is one."
+msgstr "Cada título se convierte en un widget Título y el texto que lo sigue en un widget Editor de texto. Si hay una página modelo elegida en los ajustes, se reutiliza su diseño."
+
+msgid "Generate a draft"
+msgstr "Generar un borrador"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Try saving again"
+msgstr "Intentar guardar de nuevo"
+
+msgid "Draft created"
+msgstr "Borrador creado"
+
+msgid "Title"
+msgstr "Título"
+
+msgid "Slug"
+msgstr "Slug"
+
+msgid "Language"
+msgstr "Idioma"
+
+msgid "SEO plugin"
+msgstr "Plugin SEO"
+
+msgid "Cost of this article"
+msgstr "Coste de este artículo"
+
+msgid "Edit with Elementor"
+msgstr "Editar con Elementor"
+
+msgid "Edit the draft"
+msgstr "Editar el borrador"
+
+msgid "Go to the link suggestions"
+msgstr "Ir a las sugerencias de enlaces"
+
+msgid "Generate another"
+msgstr "Generar otro"
+
+msgid "AI-generated content must be reviewed and corrected before publication. The article is created as a draft and is never published automatically."
+msgstr "El contenido generado por IA debe revisarse y corregirse antes de publicarse. El artículo se crea como borrador y nunca se publica automáticamente."
+
+msgid "To write an article, open the generator: connect your AI key, choose a topic and the plugin creates a draft with its SEO title, meta description, category, featured image and Elementor layout."
+msgstr "Para escribir un artículo, abre el generador: conecta tu clave de IA, elige un tema y el plugin crea un borrador con su título SEO, su meta descripción, su categoría, su imagen destacada y su maquetación de Elementor."
+
+msgid "Before you start:"
+msgstr "Antes de empezar:"
+
+msgid "set the options below (language, length, tone, Elementor model...) or keep the default values, then click \"Save Changes\" at the bottom of this page. Only after that, click the button below or open Flow Assistant SEO > Generate an article in the left menu. Settings that are not saved are not taken into account by the generator."
+msgstr "configura las opciones de abajo (idioma, longitud, tono, modelo de Elementor...) o deja los valores por defecto, y haz clic en «Guardar cambios» al final de esta página. Solo después, haz clic en el botón de abajo o abre Flow Assistant SEO > Generar un artículo en el menú de la izquierda. Los ajustes que no se guardan no los tiene en cuenta el generador."
+
+msgid "Open the article generator"
+msgstr "Abrir el generador de artículos"
+
+msgid "The settings below apply to the whole site. The AI provider, the API key and the model are not set here: each user enters them in their own browser in the generator (Flow Assistant SEO > Generate an article)."
+msgstr "Los ajustes de abajo se aplican a todo el sitio. El proveedor de IA, la clave API y el modelo no se configuran aquí: cada usuario los introduce en su propio navegador, en el generador (Flow Assistant SEO > Generar un artículo)."
+
+msgid "Article generation"
+msgstr "Generación de artículos"
+
+msgid "Default article language"
+msgstr "Idioma por defecto de los artículos"
+
+msgid "Can be changed for each article."
+msgstr "Se puede cambiar en cada artículo."
+
+msgid "Default article length"
+msgstr "Longitud por defecto de los artículos"
+
+msgid "Tone and instructions for all articles"
+msgstr "Tono e instrucciones para todos los artículos"
+
+msgid "e.g. Audience: owners of small businesses, beginners. Friendly and reassuring tone. Give concrete examples from everyday work. I am an accountant with 15 years of experience: write as an expert who explains simply."
+msgstr "p. ej. Público: propietarios de pequeños negocios, principiantes. Tono cercano y tranquilizador. Pon ejemplos concretos del trabajo diario. Soy asesor contable con 15 años de experiencia: escribe como un experto que explica las cosas de forma sencilla."
+
+msgid "Permanent instructions, applied to every generated article: audience, tone, tools to mention, call to action... Example: \"Use a friendly tone. Audience: craftspeople.\" For the subject of a single article, use the \"Angle of this article\" field of the generator. (1000 characters maximum)"
+msgstr "Instrucciones permanentes, aplicadas a cada artículo generado: público, tono, herramientas que mencionar, llamada a la acción... Ejemplo: «Usa un tono cercano. Público: artesanos». Para el tema de un solo artículo, usa el campo «Enfoque de este artículo» del generador. (1000 caracteres como máximo)"
+
+msgid "FAQ"
+msgstr "Preguntas frecuentes"
+
+msgid "Show the FAQ as questions that open with a click"
+msgstr "Mostrar las preguntas frecuentes como preguntas que se abren con un clic"
+
+msgid "The reader sees only the questions and clicks one to read its answer. Works with every editor (Gutenberg, Elementor, WPBakery, classic editor). Applies to the articles generated after this setting is saved."
+msgstr "El lector solo ve las preguntas y hace clic en una para leer su respuesta. Funciona con todos los editores (Gutenberg, Elementor, WPBakery, editor clásico). Se aplica a los artículos generados después de guardar este ajuste."
+
+msgid "Who can generate articles"
+msgstr "Quién puede generar artículos"
+
+msgid "Only the ticked roles can generate articles. If no role is ticked, the administrators keep the access. Administrators can always change these settings. Each user needs their own API key."
+msgstr "Solo los perfiles marcados pueden generar artículos. Si no se marca ningún perfil, los administradores conservan el acceso. Los administradores siempre pueden cambiar estos ajustes. Cada usuario necesita su propia clave API."
+
+msgid "Model page"
+msgstr "Página modelo"
+
+msgid "None (simple default layout)"
+msgstr "Ninguna (maquetación sencilla por defecto)"
+
+msgid "Optional. Choose a draft or private page built with Elementor, or an Elementor template, that contains a Heading widget and a Text Editor widget: generated articles reuse its design (fonts, colours, spacing, layout). Its own titles and texts are replaced by the article. Published pages and posts are not listed: keep your model page as a draft."
+msgstr "Opcional. Elige una página en borrador o privada creada con Elementor, o una plantilla de Elementor, que contenga un widget Título y un widget Editor de texto: los artículos generados reutilizan su diseño (fuentes, colores, espaciados, maquetación). Sus propios títulos y textos se sustituyen por el artículo. Las páginas y entradas publicadas no aparecen: deja tu página modelo como borrador."
+
+msgid "Elementor is not active on this site."
+msgstr "Elementor no está activo en este sitio."
+
+msgid "Layout without a model page"
+msgstr "Maquetación sin página modelo"
+
+msgid "Full width, without sidebar"
+msgstr "Ancho completo, sin barra lateral"
+
+msgid "Layout of the theme, with its sidebar if it has one"
+msgstr "Maquetación del tema, con su barra lateral si la tiene"
+
+msgid "Used when the model page is \"None\". With a model page, the layout of that page is copied instead."
+msgstr "Se usa cuando la página modelo es «Ninguna». Con una página modelo, se copia la maquetación de esa página."
+
+msgid "Theme title"
+msgstr "Título del tema"
+
+msgid "Hide the title printed by the theme on articles created with Elementor"
+msgstr "Ocultar el título que muestra el tema en los artículos creados con Elementor"
+
+msgid "These articles already show their title in a Heading widget (H1). Without this option, the title appears twice. Works out of the box with OceanWP, Astra, GeneratePress and Hello Elementor; other themes use a style rule."
+msgstr "Estos artículos ya muestran su título en un widget Título (H1). Sin esta opción, el título aparece dos veces. Funciona directamente con OceanWP, Astra, GeneratePress y Hello Elementor; los demás temas usan una regla de estilo."
+
+msgid "Flow Assistant SEO requires PHP 7.4 or higher."
+msgstr "Flow Assistant SEO requiere PHP 7.4 o superior."
+
+msgid "The article is too long to be saved. Choose a shorter length and try again."
+msgstr "El artículo es demasiado largo para guardarse. Elige una longitud menor e inténtalo de nuevo."
+
+msgid "The article is empty."
+msgstr "El artículo está vacío."
+
+msgid "The image was not used: it is not available."
+msgstr "No se ha usado la imagen: no está disponible."
+
+msgid "The image was not used: it is not a landscape image (wider than tall)."
+msgstr "No se ha usado la imagen: no es una imagen horizontal (más ancha que alta)."
+
+msgid "Generate an article"
+msgstr "Generar un artículo"
+
+msgid "Most capable"
+msgstr "El más potente"
+
+msgid "Very capable"
+msgstr "Muy potente"
+
+msgid "Balanced (recommended)"
+msgstr "Equilibrado (recomendado)"
+
+msgid "Fast and economical"
+msgstr "Rápido y económico"
+
+msgid "Fast, economical and reliable (recommended)"
+msgstr "Rápido, económico y fiable (recomendado)"
+
+msgid "Needs a paid API plan (billing enabled with Google)."
+msgstr "Requiere un plan de API de pago (facturación activada en Google)."
+
+msgid "Recent model: it may be busy and answer with an error. Try again later or choose another model."
+msgstr "Modelo reciente: puede estar saturado y responder con un error. Inténtalo más tarde o elige otro modelo."
+
+msgid "Claude (Anthropic)"
+msgstr "Claude (Anthropic)"
+
+msgid "OpenAI"
+msgstr "OpenAI"
+
+msgid "Gemini (Google)"
+msgstr "Gemini (Google)"
+
+msgid "Generation cancelled."
+msgstr "Generación cancelada."
+
+msgid "The article was cut off because it was too long. Choose a shorter length and try again."
+msgstr "El artículo se ha cortado porque era demasiado largo. Elige una longitud menor e inténtalo de nuevo."
+
+msgid "The AI did not return a usable article. Try again."
+msgstr "La IA no ha devuelto un artículo utilizable. Inténtalo de nuevo."
+
+#, php-format
+msgid "The provider is busy (%1$s). New attempt in %2$s seconds... A failed attempt costs nothing."
+msgstr "El proveedor está saturado (%1$s). Nuevo intento dentro de %2$s segundos... Un intento fallido no cuesta nada."
+
+msgid "Your account is on the free plan of the provider, which does not include this model (429). Enable billing with the provider, or choose another model."
+msgstr "Tu cuenta tiene el plan gratuito del proveedor, que no incluye este modelo (429). Activa la facturación con el proveedor o elige otro modelo."
+
+msgid "This model is not available for your account (404). Choose another model."
+msgstr "Este modelo no está disponible para tu cuenta (404). Elige otro modelo."
+
+msgid "The provider rejected this API key. Check that it is correct and still active."
+msgstr "El proveedor ha rechazado esta clave API. Comprueba que es correcta y sigue activa."
+
+msgid "The provider denied access (403). Check the permissions of this key."
+msgstr "El proveedor ha denegado el acceso (403). Comprueba los permisos de esta clave."
+
+msgid "Too many requests, or no credit left (429). Check your account with the provider."
+msgstr "Demasiadas solicitudes o sin crédito (429). Revisa tu cuenta con el proveedor."
+
+#, php-format
+msgid "The provider is temporarily unavailable (%s). Try again later."
+msgstr "El proveedor no está disponible temporalmente (%s). Inténtalo más tarde."
+
+#, php-format
+msgid "This Gemini model is overloaded at Google (%s), even after several attempts. Choose Gemini 3.5 Flash-Lite or another provider (Claude, OpenAI), then start again. What you entered is kept."
+msgstr "Este modelo de Gemini está sobrecargado en Google (%s), incluso tras varios intentos. Elige Gemini 3.5 Flash-Lite u otro proveedor (Claude, OpenAI) y vuelve a empezar. Lo que has introducido se conserva."
+
+#, php-format
+msgid "Unexpected answer from the provider (%s)."
+msgstr "Respuesta inesperada del proveedor (%s)."
+
+msgid "Could not reach the provider. Check your internet connection, or a firewall or security policy that blocks the request."
+msgstr "No se ha podido contactar con el proveedor. Comprueba tu conexión a internet, o si un cortafuegos o una política de seguridad bloquea la solicitud."
+
+#, php-format
+msgid "Values kept in the Flow Assistant SEO box of the article: copy them into %s with the \"Copy\" buttons. Automatic filling is included in the Pro version."
+msgstr "Valores conservados en la caja Flow Assistant SEO del artículo: cópialos en %s con los botones «Copiar». El relleno automático está incluido en la versión Pro."
+
+msgid "No supported SEO plugin detected. The values are kept in the Flow Assistant SEO box of the article."
+msgstr "No se ha detectado ningún plugin SEO compatible. Los valores se guardan en la caja Flow Assistant SEO del artículo."
+
+#, php-format
+msgid "Generating the article... %s s. Keep this page open."
+msgstr "Generando el artículo... %s s. Mantén esta página abierta."
+
+msgid "Save or enter your API key in the AI connection panel first."
+msgstr "Primero guarda o introduce tu clave API en el panel de conexión con la IA."
+
+msgid "Choose a model in the AI connection panel first."
+msgstr "Primero elige un modelo en el panel de conexión con la IA."
+
+msgid "Enter a main keyword."
+msgstr "Escribe una palabra clave principal."
+
+msgid "Choose the featured image"
+msgstr "Elegir la imagen destacada"
+
+msgid "Use this image"
+msgstr "Usar esta imagen"
+
+msgid "Please choose a landscape image (wider than tall)."
+msgstr "Elige una imagen horizontal (más ancha que alta)."
+
+msgid "None"
+msgstr "Ninguna"
+
+msgid "Set as featured image"
+msgstr "Establecer como imagen destacada"
+
+msgid "The media library could not be loaded. Reload the page."
+msgstr "No se ha podido cargar la biblioteca de medios. Vuelve a cargar la página."
+
+msgid "For a news analysis, paste the text of the news article in the \"Source\" field (at least 300 characters), not only the alert title."
+msgstr "Para un análisis de actualidad, pega el texto de la noticia en el campo «Fuente» (al menos 300 caracteres), no solo el título de la alerta."
+
+msgid "Creating the draft..."
+msgstr "Creando el borrador..."
+
+#, php-format
+msgid "The article was generated but the draft could not be created: %s. Use \"Try saving again\"."
+msgstr "El artículo se ha generado, pero no se ha podido crear el borrador: %s. Usa «Intentar guardar de nuevo»."
+
+msgid "Draft created. Review it before publishing."
+msgstr "Borrador creado. Revísalo antes de publicarlo."
+
+#, php-format
+msgid "Values written into %s"
+msgstr "Valores escritos en %s"
+
+msgid "Testing the connection..."
+msgstr "Probando la conexión..."
+
+msgid "Listed for your key"
+msgstr "Incluido en tu clave"
+
+msgid "Not listed for this key"
+msgstr "No incluido en esta clave"
+
+#, php-format
+msgid "This model name does not belong to %s. Click one of the cards, or type a valid model name."
+msgstr "Este nombre de modelo no pertenece a %s. Haz clic en una de las tarjetas o escribe un nombre de modelo válido."
+
+#, php-format
+msgid "Connection successful. Models available: %d."
+msgstr "Conexión correcta. Modelos disponibles: %d."
+
+msgid "Enter an API key first."
+msgstr "Primero introduce una clave API."
+
+msgid "Key saved in this browser."
+msgstr "Clave guardada en este navegador."
+
+msgid "Key saved for this browser session only."
+msgstr "Clave guardada solo durante esta sesión del navegador."
+
+msgid "Your browser refused to store the key. Check that site data is not blocked."
+msgstr "Tu navegador ha rechazado guardar la clave. Comprueba que los datos del sitio no estén bloqueados."
+
+msgid "Key erased from this browser."
+msgstr "Clave borrada de este navegador."
+
+msgid "A key is saved in this browser for this provider."
+msgstr "Hay una clave guardada en este navegador para este proveedor."
+
+msgid "A key is saved for this browser session only."
+msgstr "Hay una clave guardada solo durante esta sesión del navegador."
+
+msgid "No key saved in this browser for this provider."
+msgstr "No hay ninguna clave guardada en este navegador para este proveedor."
+
+#, php-format
+msgid "Estimated cost of this article with %1$s: about %2$s to %3$s, billed by your AI provider on your account. Indicative: the exact amount is on the invoice of your provider."
+msgstr "Coste estimado de este artículo con %1$s: entre %2$s y %3$s aproximadamente, facturado por tu proveedor de IA en tu cuenta. Orientativo: el importe exacto figura en la factura de tu proveedor."
+
+#, php-format
+msgid "Estimated cost of this article with %1$s: less than %2$s, billed by your AI provider on your account."
+msgstr "Coste estimado de este artículo con %1$s: menos de %2$s, facturado por tu proveedor de IA en tu cuenta."
+
+msgid "No cost estimate for this model: see the price list of your AI provider."
+msgstr "No hay estimación de coste para este modelo: consulta la lista de precios de tu proveedor de IA."
+
+#, php-format
+msgid "About %s, calculated from the tokens used and the public prices of the provider (indicative)."
+msgstr "Unos %s, calculado a partir de los tokens utilizados y de los precios públicos del proveedor (orientativo)."
+
+msgid "Not available for this model."
+msgstr "No disponible para este modelo."
+
+msgid "You do not have permission to access this page."
+msgstr "No tienes permiso para acceder a esta página."
+
+msgid "Flow Assistant SEO"
+msgstr "Flow Assistant SEO"
+
+#, php-format
+msgid "Saved in this box. Copy the values into %s by hand."
+msgstr "Guardado en esta caja. Copia los valores en %s a mano."
+
+msgid "Saved in this box. No supported SEO plugin is active: copy the values by hand where you need them."
+msgstr "Guardado en esta caja. No hay ningún plugin SEO compatible activo: copia los valores a mano donde los necesites."
+
+msgid "Copied."
+msgstr "Copiado."
+
+msgid "Could not copy. Select the text and copy it by hand."
+msgstr "No se ha podido copiar. Selecciona el texto y cópialo a mano."
+
+msgid "Saving..."
+msgstr "Guardando..."
+
+#, php-format
+msgid "Saved and sent to %s. The page reloads to show the new values..."
+msgstr "Guardado y enviado a %s. La página se vuelve a cargar para mostrar los nuevos valores..."
+
+msgid "Could not save the values."
+msgstr "No se han podido guardar los valores."
+
+#, php-format
+msgid "%1$d characters (recommended maximum: %2$d)"
+msgstr "%1$d caracteres (máximo recomendado: %2$d)"
+
+msgid "The featured image had no alternative text: it now has the main keyword."
+msgstr "La imagen destacada no tenía texto alternativo: ahora tiene la palabra clave principal."
+
+msgid "Copy"
+msgstr "Copiar"
+
+msgid "These values were saved with the article. You can edit them, copy them or save them again."
+msgstr "Estos valores se guardaron con el artículo. Puedes modificarlos, copiarlos o volver a guardarlos."
+
+msgid "These values were saved with the article. You can edit them or ask the AI for a new proposal."
+msgstr "Estos valores se guardaron con el artículo. Puedes modificarlos o pedir a la IA una nueva propuesta."
+
+msgid "Main keyword, SEO title and meta description of this article. Ask the AI for a proposal, review it, then save it."
+msgstr "Palabra clave principal, título SEO y meta descripción de este artículo. Pide una propuesta a la IA, revísala y guárdala."
+
+#, php-format
+msgid "Copy them into %s with the \"Copy\" buttons. Automatic filling is included in the Pro version."
+msgstr "Cópialos en %s con los botones «Copiar». El relleno automático está incluido en la versión Pro."
+
+msgid "No supported SEO plugin (Yoast SEO, Rank Math, SEOPress) is active: copy them by hand where you need them."
+msgstr "No hay ningún plugin SEO compatible activo (Yoast SEO, Rank Math, SEOPress): cópialos a mano donde los necesites."
+
+msgid "Main keyword"
+msgstr "Palabra clave principal"
+
+msgid "SEO title"
+msgstr "Título SEO"
+
+msgid "Meta description"
+msgstr "Meta descripción"
+
+msgid "Slug (already applied to this article)"
+msgstr "Slug (ya aplicado a este artículo)"
+
+msgid "Save"
+msgstr "Guardar"
+
+#, php-format
+msgid "Save and send to %s"
+msgstr "Guardar y enviar a %s"
+
+msgid "The AI reads the last saved version of the article: update the article first if you changed it. After saving, the page reloads so that the SEO plugin shows the new values. A featured image without alternative text receives the main keyword."
+msgstr "La IA lee la última versión guardada del artículo: actualiza primero el artículo si lo has cambiado. Después de guardar, la página se vuelve a cargar para que el plugin SEO muestre los nuevos valores. Una imagen destacada sin texto alternativo recibe la palabra clave principal."
+
+msgid "After saving, the page reloads so that the SEO plugin shows the new values. A featured image without alternative text receives the main keyword."
+msgstr "Después de guardar, la página se vuelve a cargar para que el plugin SEO muestre los nuevos valores. Una imagen destacada sin texto alternativo recibe la palabra clave principal."
+
+msgid "Saving keeps these values with the article. A featured image without alternative text receives the main keyword."
+msgstr "Al guardar, estos valores se conservan con el artículo. Una imagen destacada sin texto alternativo recibe la palabra clave principal."
+
+#, php-format
+msgid "Article language: %s"
+msgstr "Idioma del artículo: %s"
+
+msgid "The Flow Assistant SEO plugin helps write articles with an AI and suggests internal links. It collects no data about the visitors of the site, sets no cookie on the public site and sends no data to the author of the plugin without the agreement of an administrator (see \"Licences and updates\" below)."
+msgstr "El plugin Flow Assistant SEO ayuda a redactar artículos con una IA y sugiere enlaces internos. No recoge ningún dato de los visitantes del sitio, no instala ninguna cookie en el sitio público y no envía ningún dato al autor del plugin sin el consentimiento de un administrador (consulta «Licencias y actualizaciones» más abajo)."
+
+msgid "The Flow Assistant SEO plugin helps write articles with an AI. It collects no data about the visitors of the site, sets no cookie on the public site and sends no data to the author of the plugin without the agreement of an administrator (see \"Licences and updates\" below)."
+msgstr "El plugin Flow Assistant SEO ayuda a redactar artículos con una IA. No recoge ningún dato de los visitantes del sitio, no instala ninguna cookie en el sitio público y no envía ningún dato al autor del plugin sin el consentimiento de un administrador (consulta «Licencias y actualizaciones» más abajo)."
+
+msgid "What the plugin keeps on the site"
+msgstr "Lo que el plugin guarda en el sitio"
+
+msgid "The plugin settings (language, tone, Elementor model, etc.), in the database of the site."
+msgstr "Los ajustes del plugin (idioma, tono, modelo de Elementor, etc.), en la base de datos del sitio."
+
+msgid "For each article created or edited with the plugin: the SEO title, the meta description, the main keyword and the language of the article. These values stay saved with the article and are not linked to personal data of visitors."
+msgstr "Para cada artículo creado o editado con el plugin: el título SEO, la meta descripción, la palabra clave principal y el idioma del artículo. Estos valores se guardan con el artículo y no están vinculados a datos personales de los visitantes."
+
+msgid "The plugin does not save the API key, the texts sent to the AI or the answers received. Only the created article is kept, like any WordPress article."
+msgstr "El plugin no guarda la clave API, ni los textos enviados a la IA, ni las respuestas recibidas. Solo se conserva el artículo creado, como cualquier artículo de WordPress."
+
+msgid "What the plugin keeps in the browser of the user"
+msgstr "Lo que el plugin guarda en el navegador del usuario"
+
+msgid "The API key of the user for the chosen AI provider, with the chosen provider and model. They are saved in the browser storage (localStorage), or only for the current session if the user ticks \"Do not remember\"."
+msgstr "La clave API del usuario para el proveedor de IA elegido, junto con el proveedor y el modelo elegidos. Se guardan en el almacenamiento del navegador (localStorage), o solo durante la sesión actual si el usuario marca «No recordar»."
+
+msgid "The key is never sent to the server of the site or to the author of the plugin. It is only sent to the chosen AI provider."
+msgstr "La clave nunca se envía al servidor del sitio ni al autor del plugin. Solo se envía al proveedor de IA elegido."
+
+msgid "The user can delete the key at any time with the \"Erase key\" button. It can be read by anyone who has access to this browser and by a malicious browser extension: use it on a trusted computer, with a dedicated key and a spending limit."
+msgstr "El usuario puede borrar la clave en cualquier momento con el botón «Borrar la clave». Puede leerla cualquier persona con acceso a este navegador y una extensión maliciosa del navegador: úsala en un ordenador de confianza, con una clave dedicada y un límite de gasto."
+
+msgid "What is sent to the AI providers"
+msgstr "Lo que se envía a los proveedores de IA"
+
+msgid "When the user generates an article, their browser sends directly to the chosen provider (Anthropic, OpenAI or Google):"
+msgstr "Cuando el usuario genera un artículo, su navegador envía directamente al proveedor elegido (Anthropic, OpenAI o Google):"
+
+msgid "the main keyword, the secondary keywords and the angle entered;"
+msgstr "la palabra clave principal, las palabras clave secundarias y el enfoque introducidos;"
+
+msgid "the source text pasted in the \"Source\" field, if any;"
+msgstr "el texto fuente pegado en el campo «Fuente», si lo hay;"
+
+msgid "the names of the categories of the site and the tone instructions entered in the settings;"
+msgstr "los nombres de las categorías del sitio y las instrucciones de tono introducidas en los ajustes;"
+
+msgid "the requested language and length, and the API key for authentication."
+msgstr "el idioma y la longitud solicitados, y la clave API para la autenticación."
+
+msgid "When the user clicks \"Propose with AI\" on the edit screen of an article, their browser sends the title and the text of this article (its last saved version) to the chosen provider, with the language and the tone instructions, to receive a main keyword, an SEO title and a meta description."
+msgstr "Cuando el usuario hace clic en «Proponer con IA» en la pantalla de edición de un artículo, su navegador envía el título y el texto de ese artículo (su última versión guardada) al proveedor elegido, junto con el idioma y las instrucciones de tono, para recibir una palabra clave principal, un título SEO y una meta descripción."
+
+msgid "The connection test only sends the API key, to ask the provider for its list of models."
+msgstr "La prueba de conexión solo envía la clave API, para pedir al proveedor su lista de modelos."
+
+msgid "Do not paste personal data in these fields (names, addresses, contact details, information about customers): it would be sent to the provider."
+msgstr "No pegues datos personales en estos campos (nombres, direcciones, datos de contacto, información de clientes): se enviarían al proveedor."
+
+msgid "These providers process this data under their own terms. The user is responsible for the account and the key they use:"
+msgstr "Estos proveedores tratan estos datos según sus propias condiciones. El usuario es responsable de la cuenta y de la clave que utiliza:"
+
+msgid "The search for internal links is done on the server of the site, without sending any content to an external service."
+msgstr "La búsqueda de enlaces internos se hace en el servidor del sitio, sin enviar ningún contenido a un servicio externo."
+
+msgid "Licences and updates (Freemius)"
+msgstr "Licencias y actualizaciones (Freemius)"
+
+msgid "The licences, payments and updates of the Pro version are handled by the Freemius service. Nothing is sent to Freemius as long as no administrator connects the site to Freemius (Account page of the plugin) or activates a Pro licence. Then, the address of the site, the name and e-mail address of the administrator and technical information (versions of WordPress, PHP and the plugin, language of the site) are sent to Freemius, and shared with the author of the plugin. The list of plugins and themes is only sent if the administrator allows it."
+msgstr "Las licencias, los pagos y las actualizaciones de la versión Pro los gestiona el servicio Freemius. No se envía nada a Freemius mientras ningún administrador conecte el sitio a Freemius (página Cuenta del plugin) o active una licencia Pro. A partir de entonces, se envían a Freemius la dirección del sitio, el nombre y el correo electrónico del administrador e información técnica (versiones de WordPress, PHP y del plugin, idioma del sitio), que se comparten con el autor del plugin. La lista de plugins y temas solo se envía si el administrador lo autoriza."
+
+msgid "Who has access to what"
+msgstr "Quién tiene acceso a qué"
+
+msgid "Only the authorized users of the site (roles chosen in the settings) can use the generator and the link suggestions."
+msgstr "Solo los usuarios autorizados del sitio (perfiles elegidos en los ajustes) pueden usar el generador y las sugerencias de enlaces."
+
+msgid "Only the authorized users of the site (roles chosen in the settings) can use the generator."
+msgstr "Solo los usuarios autorizados del sitio (perfiles elegidos en los ajustes) pueden usar el generador."
+
+msgid "Retention period"
+msgstr "Plazo de conservación"
+
+msgid "The values saved with the articles follow the life of the article. The plugin settings are deleted when the plugin is uninstalled (the values saved with each article stay). The API key stays in the browser until the user erases it or clears the site data in their browser."
+msgstr "Los valores guardados con los artículos siguen la vida del artículo. Los ajustes del plugin se borran al desinstalarlo (los valores guardados con cada artículo se conservan). La clave API se queda en el navegador hasta que el usuario la borra o elimina los datos del sitio en su navegador."
+
+msgid "French"
+msgstr "Francés"
+
+msgid "Portuguese"
+msgstr "Portugués"
+
+msgid "Spanish"
+msgstr "Español"
+
+msgid "English"
+msgstr "Inglés"
+
+msgid "Short (about 700 words)"
+msgstr "Corto (unas 700 palabras)"
+
+msgid "Medium (about 1100 words)"
+msgstr "Medio (unas 1100 palabras)"
+
+msgid "Long (about 1600 words)"
+msgstr "Largo (unas 1600 palabras)"
+
+msgid "Settings"
+msgstr "Ajustes"
+
+msgid "Get Flow Assistant SEO Pro"
+msgstr "Conseguir Flow Assistant SEO Pro"
+
+msgid "Get Pro"
+msgstr "Pasar a Pro"
+
+msgid "Flow Assistant SEO is installed."
+msgstr "Flow Assistant SEO está instalado."
+
+msgid "Everything is in the \"Flow Assistant SEO\" menu of the left bar. Start with the settings: language, length and above all \"Tone and instructions for all articles\" (your audience, your expertise, your style). This is what makes the articles fit your site. Then open \"Generate an article\"."
+msgstr "Todo está en el menú «Flow Assistant SEO» de la barra de la izquierda. Empieza por los ajustes: idioma, longitud y, sobre todo, «Tono e instrucciones para todos los artículos» (tu público, tu experiencia, tu estilo). Es lo que adapta los artículos a tu sitio. Después abre «Generar un artículo»."
+
+msgid "1. Set up the plugin"
+msgstr "1. Configurar el plugin"
+
+msgid "2. Generate my first article"
+msgstr "2. Generar mi primer artículo"
+
+msgid "The article generator is in the \"Flow Assistant SEO\" menu of the left bar."
+msgstr "El generador de artículos está en el menú «Flow Assistant SEO» de la barra de la izquierda."
+
+msgid "Generate my first article"
+msgstr "Generar mi primer artículo"
+
+msgid "Hide this message"
+msgstr "Ocultar este mensaje"
+
+msgid "Support"
+msgstr "Soporte"
+
+msgid "Need help? Write to"
+msgstr "¿Necesitas ayuda? Escribe a"
+
+msgid "Never send your API key or your passwords."
+msgstr "No envíes nunca tu clave API ni tus contraseñas."
+
+msgid "Internal link suggestions"
+msgstr "Sugerencias de enlaces internos"
+
+msgid "Analysing the articles of the site..."
+msgstr "Analizando los artículos del sitio..."
+
+#, php-format
+msgid "Internal links in this article: %1$s of %2$s allowed. Suggestions found: %3$s."
+msgstr "Enlaces internos en este artículo: %1$s de %2$s permitidos. Sugerencias encontradas: %3$s."
+
+msgid "The maximum number of internal links is reached: no more suggestions."
+msgstr "Se ha alcanzado el número máximo de enlaces internos: no hay más sugerencias."
+
+msgid "No suggestion: no other article of the same language shares enough words with this one, or the matching words are already linked or inside a title."
+msgstr "Ninguna sugerencia: ningún otro artículo del mismo idioma comparte suficientes palabras con este, o las palabras que coinciden ya tienen enlace o están dentro de un título."
+
+msgid "Insert the link"
+msgstr "Insertar el enlace"
+
+msgid "Inserting..."
+msgstr "Insertando..."
+
+msgid "Link inserted and checked in the saved article. Use \"See the link in the article\" to see it, then reload this page before editing the article."
+msgstr "Enlace insertado y comprobado en el artículo guardado. Usa «Ver el enlace en el artículo» para verlo y vuelve a cargar esta página antes de editar el artículo."
+
+msgid "Added in the Elementor text widget."
+msgstr "Añadido en el widget de texto de Elementor."
+
+msgid "Added in the article content."
+msgstr "Añadido en el contenido del artículo."
+
+msgid "See the link in the article"
+msgstr "Ver el enlace en el artículo"
+
+msgid "Inserted"
+msgstr "Insertado"
+
+msgid "The request failed. Check your connection and try again."
+msgstr "La solicitud ha fallado. Comprueba tu conexión e inténtalo de nuevo."
+
+msgid "Relevance"
+msgstr "Pertinencia"
+
+msgid "Link text"
+msgstr "Texto del enlace"
+
+msgid "Position in the article"
+msgstr "Posición en el artículo"
+
+msgid "How does it work?"
+msgstr "¿Cómo funciona?"
+
+msgid "An internal link leads the reader from this article to another article of your site. It helps Google understand your site and keeps your readers longer."
+msgstr "Un enlace interno lleva al lector de este artículo a otro artículo de tu sitio. Ayuda a Google a entender tu sitio y mantiene a tus lectores más tiempo."
+
+msgid "Save this article first: the analysis reads its last saved version."
+msgstr "Guarda primero este artículo: el análisis lee su última versión guardada."
+
+msgid "Click \"Analyse\". The plugin looks for expressions of this article that match the title or the main keyword of your other published articles of the same language."
+msgstr "Haz clic en «Analizar». El plugin busca expresiones de este artículo que coincidan con el título o la palabra clave principal de tus otros artículos publicados del mismo idioma."
+
+msgid "For each suggestion, check the link text and the target article: they must talk about the same thing."
+msgstr "En cada sugerencia, comprueba el texto del enlace y el artículo de destino: deben tratar de lo mismo."
+
+msgid "Click \"Insert the link\": the link is written directly into the saved article, there is nothing else to save."
+msgstr "Haz clic en «Insertar el enlace»: el enlace se escribe directamente en el artículo guardado, no hay nada más que guardar."
+
+msgid "Reload this page before editing the article again, otherwise the editor would save its old version without the link."
+msgstr "Vuelve a cargar esta página antes de editar de nuevo el artículo; si no, el editor guardaría su versión antigua sin el enlace."
+
+msgid "No suggestion? You need other published articles on close topics. The \"Quality of the suggestions\" slider gives more suggestions towards \"Permissive\"."
+msgstr "¿Ninguna sugerencia? Necesitas otros artículos publicados sobre temas cercanos. El control «Calidad de las sugerencias» da más sugerencias hacia «Permisivo»."
+
+msgid "Quality of the suggestions"
+msgstr "Calidad de las sugerencias"
+
+msgid "Strict"
+msgstr "Estricto"
+
+msgid "Permissive"
+msgstr "Permisivo"
+
+msgid "Analyse"
+msgstr "Analizar"
+
+msgid "Preview with internal links outlined"
+msgstr "Vista previa con los enlaces internos resaltados"
+
+#, php-format
+msgid "Preview: internal links in the text (dashed orange outline): %d"
+msgstr "Vista previa: enlaces internos en el texto (contorno naranja discontinuo): %d"
+
+msgid "Show or hide the outline"
+msgstr "Mostrar u ocultar el contorno"
+
+msgid "Invalid request."
+msgstr "Solicitud no válida."
+
+msgid "Underlined and bold"
+msgstr "Subrayado y en negrita"
+
+msgid "Highlighted (soft yellow background)"
+msgstr "Resaltado (fondo amarillo suave)"
+
+msgid "Theme style (no change)"
+msgstr "Estilo del tema (sin cambios)"
+
+msgid "Posts"
+msgstr "Entradas"
+
+msgid "Pages"
+msgstr "Páginas"
+
+msgid "Article not found."
+msgstr "Artículo no encontrado."
+
+msgid "This link cannot be inserted."
+msgstr "No se puede insertar este enlace."
+
+msgid "The maximum number of internal links is reached for this article."
+msgstr "Se ha alcanzado el número máximo de enlaces internos para este artículo."
+
+msgid "This article already links to this page."
+msgstr "Este artículo ya enlaza a esta página."
+
+msgid "The link could not be saved in the article."
+msgstr "No se ha podido guardar el enlace en el artículo."
+
+msgid "The text was not found in the article. It may have changed: analyse again."
+msgstr "No se ha encontrado el texto en el artículo. Puede que haya cambiado: vuelve a analizar."
+
+msgid "The AI did not return usable SEO fields. Try again."
+msgstr "La IA no ha devuelto campos SEO utilizables. Inténtalo de nuevo."
+
+msgid "The answer of the AI was cut off. Try again, or choose another model."
+msgstr "La respuesta de la IA se ha cortado. Inténtalo de nuevo o elige otro modelo."
+
+#, php-format
+msgid "The AI reads the article (%1$s, %2$s)... Keep this page open."
+msgstr "La IA está leyendo el artículo (%1$s, %2$s)... Mantén esta página abierta."
+
+msgid "Proposal ready. Review it, edit it if needed, then click the save button. Nothing is saved yet."
+msgstr "Propuesta lista. Revísala, modifícala si hace falta y haz clic en el botón de guardar. Todavía no se ha guardado nada."
+
+msgid "The article has no text yet. Write and save it first: the AI reads the saved version."
+msgstr "El artículo todavía no tiene texto. Escríbelo y guárdalo primero: la IA lee la versión guardada."
+
+#, php-format
+msgid "No API key is saved in this browser for %s. Save it in the AI connection panel of the \"Generate an article\" page, then come back."
+msgstr "No hay ninguna clave API guardada en este navegador para %s. Guárdala en el panel de conexión con la IA de la página «Generar un artículo» y vuelve aquí."
+
+msgid "Open the AI connection panel"
+msgstr "Abrir el panel de conexión con la IA"
+
+#, php-format
+msgid "Words in the keyword: %d (recommended: 2 to 4)"
+msgstr "Palabras en la palabra clave: %d (recomendado: de 2 a 4)"
+
+#, php-format
+msgid "In the introduction (first paragraph): %s"
+msgstr "En la introducción (primer párrafo): %s"
+
+#, php-format
+msgid "In the text: %1$d times (recommended: at least %2$d)"
+msgstr "En el texto: %1$d veces (recomendado: al menos %2$d)"
+
+#, php-format
+msgid "In the subheadings (H2, H3): %1$d of %2$d (recommended: at least one, not all)"
+msgstr "En los subtítulos (H2, H3): %1$d de %2$d (recomendado: al menos uno, no todos)"
+
+msgid "The article has no H2 or H3 subheading."
+msgstr "El artículo no tiene ningún subtítulo H2 o H3."
+
+#, php-format
+msgid "In the SEO title: %s"
+msgstr "En el título SEO: %s"
+
+#, php-format
+msgid "In the meta description: %s"
+msgstr "En la meta descripción: %s"
+
+msgid "yes"
+msgstr "sí"
+
+msgid "no"
+msgstr "no"
+
+msgid "The exact keyword is looked for in the last saved version of the article, as the SEO analysis of Yoast SEO does. Add it yourself to the text where it is missing."
+msgstr "La palabra clave exacta se busca en la última versión guardada del artículo, como hace el análisis SEO de Yoast SEO. Añádela tú mismo al texto donde falte."
+
+msgid "Propose with AI"
+msgstr "Proponer con IA"
+
+msgid "Internal links"
+msgstr "Enlaces internos"
+
+msgid "Maximum internal links per article"
+msgstr "Número máximo de enlaces internos por artículo"
+
+msgid "Too many internal links can hurt your SEO. 5 is a good starting point."
+msgstr "Demasiados enlaces internos pueden perjudicar tu SEO. 5 es un buen punto de partida."
+
+msgid "Suggestion quality"
+msgstr "Calidad de las sugerencias"
+
+msgid "1 = strict (only very close articles), 5 = permissive (more suggestions, even if the link is less relevant). Internal links between articles of the same category do not need to be perfect: 3 or 4 is a good choice. You can also change it for each analysis in the article."
+msgstr "1 = estricto (solo artículos muy cercanos), 5 = permisivo (más sugerencias, aunque el enlace sea menos pertinente). Los enlaces internos entre artículos de la misma categoría no tienen que ser perfectos: 3 o 4 es una buena elección. También puedes cambiarlo en cada análisis, dentro del artículo."
+
+msgid "Same category"
+msgstr "Misma categoría"
+
+msgid "Only suggest articles of the same category as the article being edited"
+msgstr "Sugerir solo artículos de la misma categoría que el artículo que se está editando"
+
+msgid "This builds links between articles of the same theme. The default category is ignored when an article has another one."
+msgstr "Así se crean enlaces entre artículos del mismo tema. La categoría por defecto se ignora cuando un artículo tiene otra."
+
+msgid "Link style"
+msgstr "Estilo de los enlaces"
+
+msgid "How the internal links added by the plugin look to your readers, so that they can see them. Applies to the links added from now on."
+msgstr "Cómo ven tus lectores los enlaces internos añadidos por el plugin, para que puedan distinguirlos. Se aplica a los enlaces añadidos a partir de ahora."
+
+msgid "Excluded content (IDs)"
+msgstr "Contenido excluido (ID)"
+
+msgid "IDs of pages or posts that must never receive links (legal notice, contact, cart...), separated by commas. The ID appears in the address bar when you edit a page (post=123)."
+msgstr "ID de las páginas o entradas que nunca deben recibir enlaces (aviso legal, contacto, carrito...), separados por comas. El ID aparece en la barra de direcciones cuando editas una página (post=123)."
+
+msgid "Content types analysed"
+msgstr "Tipos de contenido analizados"

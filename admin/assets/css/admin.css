@@ -1,0 +1,232 @@
+.flow-assistant-seo .fas-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	margin: 16px 0;
+	max-width: 900px;
+	padding: 4px 20px 12px;
+}
+
+.flow-assistant-seo .fas-help summary {
+	cursor: pointer;
+	font-size: 1.3em;
+	font-weight: 600;
+	margin: 12px 0 8px;
+}
+
+.flow-assistant-seo .fas-help ol {
+	margin: 8px 0 8px 22px;
+}
+
+.flow-assistant-seo .fas-help li {
+	margin-bottom: 6px;
+}
+
+.flow-assistant-seo [hidden] {
+	display: none !important;
+}
+
+.flow-assistant-seo .fas-key-links {
+	margin: 8px 0 4px;
+}
+
+.flow-assistant-seo .fas-key-link {
+	display: inline-block;
+	font-size: 14px;
+	font-weight: 600;
+	margin-right: 16px;
+}
+
+.flow-assistant-seo .fas-image-preview {
+	align-items: center;
+	display: flex;
+	gap: 12px;
+	margin-bottom: 8px;
+}
+
+.flow-assistant-seo .fas-image-preview img {
+	border: 1px solid #c3c4c7;
+	border-radius: 2px;
+	max-height: 90px;
+	max-width: 160px;
+}
+
+.flow-assistant-seo .fas-model-cards {
+	display: grid;
+	gap: 10px;
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	max-width: 760px;
+}
+
+.flow-assistant-seo .fas-model-card {
+	background: #fff;
+	border: 2px solid #c3c4c7;
+	border-radius: 4px;
+	cursor: pointer;
+	display: block;
+	padding: 10px 12px;
+}
+
+.flow-assistant-seo .fas-model-card:hover {
+	border-color: #2271b1;
+}
+
+.flow-assistant-seo .fas-model-card.is-selected {
+	background: #f0f6fc;
+	border-color: #2271b1;
+}
+
+.flow-assistant-seo .fas-model-card.is-unavailable {
+	opacity: .55;
+}
+
+.flow-assistant-seo .fas-model-card input {
+	margin: 0 6px 0 0;
+}
+
+.flow-assistant-seo .fas-model-name {
+	font-weight: 600;
+}
+
+.flow-assistant-seo .fas-model-note {
+	font-style: italic;
+}
+
+.flow-assistant-seo .fas-model-meta {
+	color: #50575e;
+	display: block;
+	font-size: 12px;
+	margin-top: 4px;
+}
+
+.flow-assistant-seo .fas-model-status {
+	display: block;
+	font-size: 12px;
+	font-weight: 600;
+	margin-top: 4px;
+}
+
+.flow-assistant-seo .fas-model-card.is-available .fas-model-status {
+	color: #007017;
+}
+
+.flow-assistant-seo .fas-model-card.is-unavailable .fas-model-status {
+	color: #b32d2e;
+}
+
+.flow-assistant-seo .fas-summary {
+	display: grid;
+	gap: 6px 16px;
+	grid-template-columns: max-content 1fr;
+	margin: 0 0 16px;
+}
+
+.flow-assistant-seo .fas-summary dt {
+	font-weight: 600;
+}
+
+.flow-assistant-seo .fas-summary dd {
+	margin: 0;
+}
+
+.flow-assistant-seo .fas-box-row {
+	margin-bottom: 14px;
+}
+
+.flow-assistant-seo .fas-box-row label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 4px;
+}
+
+.flow-assistant-seo .fas-box-field {
+	align-items: flex-start;
+	display: flex;
+	gap: 8px;
+}
+
+.flow-assistant-seo .fas-box-field textarea {
+	flex: 1;
+	resize: vertical;
+}
+
+.flow-assistant-seo .fas-links-list {
+	margin: 0;
+	padding: 0;
+}
+
+.flow-assistant-seo .fas-links-item {
+	border-top: 1px solid #dcdcde;
+	list-style: none;
+	margin: 0;
+	padding: 10px 0;
+}
+
+.flow-assistant-seo .fas-links-details {
+	color: #50575e;
+	display: inline-block;
+	margin: 4px 0 8px;
+}
+
+.flow-assistant-seo .fas-status {
+	font-weight: 600;
+	min-height: 1.5em;
+}
+
+.flow-assistant-seo .fas-status--ok {
+	color: #007017;
+}
+
+.flow-assistant-seo .fas-status--error {
+	color: #d63638;
+}
+
+.flow-assistant-seo .fas-count--over {
+	color: #d63638;
+}
+
+.flow-assistant-seo .fas-box-actions .button {
+	margin: 0 8px 8px 0;
+}
+
+.flow-assistant-seo .fas-box-field textarea.fas-single {
+	resize: none;
+}
+
+.flow-assistant-seo .fas-checks-box {
+	margin: -4px 0 16px;
+}
+
+.flow-assistant-seo .fas-checks {
+	margin: 0 0 4px;
+}
+
+.flow-assistant-seo .fas-check {
+	margin: 0 0 2px;
+	padding-left: 18px;
+	position: relative;
+}
+
+.flow-assistant-seo .fas-check::before {
+	border-radius: 50%;
+	content: "";
+	height: 10px;
+	left: 0;
+	position: absolute;
+	top: 5px;
+	width: 10px;
+}
+
+.flow-assistant-seo .fas-check--ok::before {
+	background: #007017;
+}
+
+.flow-assistant-seo .fas-check--bad::before {
+	background: #d63638;
+}
+
+.flow-assistant-seo .fas-cost:not(:empty) {
+	background: #f0f6fc;
+	border-left: 4px solid #2271b1;
+	padding: 8px 12px;
+}

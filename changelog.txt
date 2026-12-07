@@ -1,0 +1,174 @@
+Flow Assistant SEO - changelog of the versions before 1.0.0
+(The recent versions are in readme.txt.)
+
+= 0.13.20 =
+* SEO box: keyword checks under the main keyword, updated while you type: number of words, presence in the introduction, number of uses in the text (with the recommended minimum), presence in the subheadings, the SEO title and the meta description. They look for the exact keyword in the last saved version of the article, like the SEO analysis of Yoast SEO.
+* "Propose with AI" now asks for a keyword that is already in the first paragraph and used often enough in the text, and sends the introduction and the subheadings to the AI.
+* When saving the SEO fields, a featured image without alternative text receives the main keyword (an existing text is never replaced).
+* Internal links: when no link text of 4 to 6 words fits, a text of 3 words is proposed instead of nothing. Longer texts and the keyword of the target keep the priority.
+* The one-line fields of the box can no longer be resized.
+
+= 0.13.19 =
+* New: SEO fields for existing articles. On the edit screen of any post or page, the Flow Assistant SEO box shows the main keyword, SEO title and meta description (those of Yoast SEO, Rank Math or SEOPress when the article has some). "Propose with AI" asks the AI chosen in the AI connection panel for new values from the text of the article; you review and edit them, then "Save and send to" writes them into the SEO plugin. The page then reloads so that the SEO plugin shows them. Nothing is saved without your click.
+* The fields of the box can now be edited, with live character counters (in red above the recommended limit).
+* The privacy policy text mentions the text of the article sent to the AI provider for this proposal.
+
+= 0.13.18 =
+* Who can generate articles: the Administrator box is ticked by default and can now be unticked, for example to keep the generator for editors only. If no role is ticked, administrators keep the access, and they can always change the settings. Settings saved with an older version keep the access of administrators.
+
+= 0.13.17 =
+* Internal links: the link text now has 4 to 6 words, starting and ending with a meaningful word, or is the keyword of the target article (a complete expression, from 3 words). A longer text is only chosen when it holds more words describing the target.
+* Elementor model page: the list only offers Elementor templates and pages or posts built with Elementor that are drafts or private. Published pages and posts, the real content of the site, are no longer listed.
+* New default settings (new installations only): only administrators can generate articles, the layout without a model page is the theme layout with its sidebar, and only posts are analysed for internal links.
+
+= 0.13.16 =
+* Security: the server refuses an article bigger than 200 000 characters (a long article is about 15 000).
+* Accessibility: the green of success messages is darker, easier to read.
+* Tested on a fresh WordPress 5.8 with PHP 7.4, and on the latest WordPress with PHP 8.4.
+
+= 0.13.15 =
+* Elementor model page: when the model puts each heading and its text in its own container, the article now gets one container per section, with the settings of the model container of the same heading level (spacing, margins). Before, the whole article went into the first container and the others stayed empty.
+* A container of the model left empty after its headings and texts are replaced is removed.
+
+= 0.13.14 =
+* Gemini: when a model is still overloaded at Google after the new attempts (error 503), the message now suggests choosing Gemini 3.5 Flash-Lite or another provider, and says that what you entered is kept.
+
+= 0.13.13 =
+* Privacy: the plugin now suggests a text for the privacy policy of your site (Settings > Privacy > Policy guide). It explains what the plugin keeps on the site and in the browser, and what is sent to the AI providers. In English, French and European Portuguese.
+* Changelog: the version numbers of 0.13.2 to 0.13.11 are fixed.
+
+= 0.13.12 =
+* The link to the plugin settings is now step 1 of the "Getting started" box (shown to administrators), followed by the other steps.
+
+= 0.13.11 =
+* Direct link to the "Internal link suggestions" box: a button in the result panel after generation, and a link in the "Getting started" box that opens your latest draft at that box. The editor scrolls to it.
+* Getting started: the category step no longer mentions the AI choice.
+
+= 0.13.10 =
+* New "Getting started" box at the top of the Generate with AI page: the steps from the AI connection to publishing, in French, European Portuguese and English. It can be folded.
+
+= 0.13.9 =
+* New setting "Layout without a model page" (Settings > Flow Assistant SEO > Elementor): choose between full width without sidebar (default) and the layout of your theme with its sidebar.
+
+= 0.13.8 =
+* The featured image now gets the main keyword as alternative text when it has none (better for SEO and accessibility). An existing alternative text is never replaced.
+
+= 0.13.7 =
+* The full text of the GNU General Public License v2 is now included (license.txt). No change in behavior.
+
+= 0.13.6 =
+* Gemini: the default model is now Gemini 3.5 Flash-Lite (the most reliable). Gemini 3.8 and 3.6 Flash show a note that they may be busy; Gemini 3.1 Pro shows that it needs a paid API plan.
+* A note under the model cards explains that the API is billed by the provider and that a green connection test does not mean the model is free or available.
+
+= 0.13.5 =
+* Better Yoast scores: the focus keyword is now a short phrase of 2 to 4 words, used in the title, meta description, introduction, slug, about half of the subheadings and regularly in the text. Shorter sentences and less passive voice.
+* A hint under the "Main keyword" field explains how to write a good keyword.
+
+= 0.13.4 =
+* Articles are easier to read: the AI now follows the readability rules of SEO plugins such as Yoast (short sentences and paragraphs, transition words, active voice, varied sentence openings, a subheading at least every 250 words).
+
+= 0.13.3 =
+* Plugin Check, all categories: the two remaining performance notices (short exclusion list, model search limited to 100 results on the settings page) are documented in the code. No change in behavior.
+
+= 0.13.2 =
+* Plugin Check: the only warning (manual loading of the translations, needed because they are bundled in the plugin) is now documented in the code.
+
+= 0.13.1 =
+* Code cleaned up to follow the WordPress coding standards (checked with PHP_CodeSniffer, zero findings). No change in behavior.
+* "Tested up to" updated.
+
+= 0.13.0 =
+* The plugin interface is translated into French and European Portuguese (192 texts). It follows the language of your WordPress profile (Users > Profile > Language). Any other language shows English.
+
+= 0.12.6 =
+* AI connection: the suggestions of the "Other model" field now always list the models of the chosen provider (the four main ones, then the other models of your key after a test). They no longer show the models of the previously chosen provider.
+* A model name that does not belong to the chosen provider (for example a Gemini model with Claude) is refused with a clear message, in the panel and before a generation, and the connection test no longer turns green in that case.
+
+= 0.12.5 =
+* AI connection: the "Save key" button is removed. The button "Test connection and save the key" tests the key and keeps it in the browser when it works.
+* After the test, only the card of the chosen model says whether the key lists it (before, all cards turned green).
+
+= 0.12.4 =
+* When a provider is busy (errors 502, 503, 504, 529), the plugin waits and tries again up to 3 times (4, 10 and 20 seconds). A failed attempt costs nothing.
+* A clearer message when a Google account on the free plan does not include the chosen model (error 429).
+
+= 0.12.3 =
+* Gemini: the card "Gemini 2.5 Flash" (no longer offered to new accounts) is replaced by "Gemini 3.6 Flash". A 404 error now says that the model is not available for the account. Gemini generation tested with Gemini 3.5 Flash-Lite.
+
+= 0.12.2 =
+* OpenAI: articles are now requested with the Responses API, because the recent models refuse function tools with the older Chat Completions API. The plugin retries without an optional setting if a model refuses it.
+
+= 0.12.1 =
+* The prices are no longer shown on the model cards.
+* A successful "Test connection" now keeps the key in this browser, so it is still there after a reload (before, only "Save key" did it).
+
+= 0.12.0 =
+* AI connection: the four main models of each provider are shown as cards to click (Claude, OpenAI, Gemini), with their level. "Test connection" shows which ones your key can use. Another model can still be typed.
+* OpenAI and Gemini can now be chosen as providers (first version, to be tested with real keys).
+
+= 0.11.0 =
+* Internal links are spread over the article: around 1/4, 1/2 and 3/4 of the text (up to 3 new links, never two in the same place). The box shows the position of each suggestion, and the link is inserted at the occurrence closest to that position.
+
+= 0.10.3 =
+* The editor preview of internal links now draws a dashed orange outline instead of a yellow background, so the reader style (bold, underlined) stays visible, with a button to hide the outline.
+
+= 0.10.2 =
+* Default link style is now underlined and bold. Article lengths are now about 700, 1100 and 1600 words.
+
+= 0.10.1 =
+* Internal links in Elementor articles: the link was saved but the page kept showing the old content because Elementor caches the rendered page. The cache is now cleared after each insertion, and the insertion is checked in the saved article.
+
+= 0.10.0 =
+* Internal links: suggestions only concern articles of the same category (can be turned off), and a quality slider from 1 (strict) to 5 (permissive) sets how demanding they are, in the settings and in the article box.
+* The preview with highlighted links now only highlights links inside the article text, not the links of the theme (author, category, related posts).
+
+= 0.9.0 =
+* Internal links: the link text now has 3 or 4 words (never a single word), taken from the article where several words describe the target.
+* New setting Link style: links added by the plugin can be highlighted or underlined for every reader.
+
+= 0.8.1 =
+* Internal links: after an insertion the box says where the link was added and offers a preview with all internal links highlighted in yellow (only visible to people who can edit posts). The box also has a permanent preview button.
+
+= 0.8.0 =
+* Internal link suggestions: a box on the article edit screen analyses the site (no AI, no key needed), proposes links with a relevance score and the text to link, and inserts them in one click (also inside Elementor text widgets). Limits: maximum links per article, excluded pages, same language only.
+
+= 0.7.0 =
+* Elementor articles: the title printed by the theme is removed so the page has a single H1 (OceanWP, Astra, GeneratePress, Hello Elementor; other themes use a style rule). Can be turned off in the settings.
+
+= 0.6.3 =
+* The main keyword is translated into the article language, so the title, SEO title and meta description are no longer left in the language of the keyword.
+
+= 0.6.2 =
+* The chosen article language is now enforced even when the keywords or the pasted source are in another language.
+
+= 0.6.1 =
+* Settings page: the shortcut box now tells to set or keep the defaults and save the settings before opening the generator.
+
+= 0.6.0 =
+* Generator: choose the category (or let the AI choose) and a landscape featured image, from the media library or uploaded from your computer.
+* Articles now use a real heading outline (H2, H3, H4) and each level takes the style of the matching Heading widget of the Elementor model.
+* Shortcut from the settings page to the generator, and back.
+
+= 0.5.1 =
+* Elementor: the page layout of the model (page template, hide title) is copied so the title is not shown twice; without a model, Elementor's Full Width template is used.
+* The list of Elementor models no longer offers the articles created by the plugin.
+
+= 0.5.0 =
+* Elementor: articles can be created as Heading and Text Editor widgets. An optional model page (Settings > Flow Assistant SEO > Elementor) gives them its design.
+
+= 0.4.0 =
+* New article type "News analysis" (lead, sections, tips, conclusion) and a "Source" field: the AI relies only on the text you paste.
+* Meta descriptions are limited to 150 characters.
+
+= 0.3.0 =
+* The SEO title, meta description and keyword are written into Yoast SEO, Rank Math or SEOPress when active. A button in the article box sends them again on demand.
+* Titles are written in sentence case in French and Portuguese.
+
+= 0.2.1 =
+* The SEO title, meta description and keyword generated with an article are kept in a box on the article edit screen.
+
+= 0.2.0 =
+* Article generator with Claude: creates a draft with title, structure, slug, category, SEO title and meta description.
+
+= 0.1.0 =
+* First version: settings page and AI connection panel (Claude).
